@@ -1,0 +1,13 @@
+# Local Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+# Local secrets
+.env
+.env.*
+!.env.example
+# Local backup files
+*_backup_*.csv
+*_backup.csv
+*.bak

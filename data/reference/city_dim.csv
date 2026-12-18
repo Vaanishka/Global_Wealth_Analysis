@@ -1,0 +1,20 @@
+city_id,city_name,iso3,city_state
+dubai,Dubai,ARE,False
+abu_dhabi,Abu Dhabi,ARE,False
+riyadh,Riyadh,SAU,False
+jeddah,Jeddah,SAU,False
+mumbai,Mumbai,IND,False
+delhi,Delhi,IND,False
+bengaluru,Bengaluru,IND,False
+tokyo,Tokyo,JPN,False
+osaka,Osaka,JPN,False
+singapore,Singapore,SGP,True
+seoul,Seoul,KOR,False
+bangkok,Bangkok,THA,False
+jakarta,Jakarta,IDN,False
+mexico_city,Mexico City,MEX,False
+london,London,GBR,False
+paris,Paris,FRA,False
+milan,Milan,ITA,False
+zurich,Zurich,CHE,False
+new_york,New York,USA,False
