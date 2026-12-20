@@ -377,7 +377,6 @@ cities = [
 
 city_indicators = [
     "uhnwi_count",
-    "prime_retail_rent_usd_sqm_year",
     "prime_residential_price_index",
     "airport_passengers",
     "direct_international_destinations",
