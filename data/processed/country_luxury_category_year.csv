@@ -1,0 +1,1471 @@
+iso3,country,year,product_code,product_description,import_value_usd,import_hs_version,mean_tariff_pct,median_tariff_pct,tariff_product_count,tariff_hs_version,tariff_reporter_code,tariff_reporting_scope,hs_version_match
+ARE,United Arab Emirates,2010,33,"Perfumes, cosmetics and toiletries",1719498740.0,H3,5.0,5.0,29.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2010,42,Leather articles and travel goods,489683098.0,H3,5.0,5.0,20.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2010,61,Knitted apparel,1136148496.0,H3,5.0,5.0,106.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2010,62,Non-knitted apparel,1295415735.0,H3,5.0,5.0,113.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2010,64,Footwear,686159977.0,H3,5.0,5.0,26.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2010,71,"Precious metals, gemstones and jewellery",37900951498.0,H3,3.1132075471698113,5.0,53.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2010,91,Clocks and watches,655791214.0,H3,5.0,5.0,51.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2011,33,"Perfumes, cosmetics and toiletries",2078721308.0,H3,5.0,5.0,29.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2011,42,Leather articles and travel goods,650767868.0,H3,5.0,5.0,20.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2011,61,Knitted apparel,1374949460.0,H3,5.0,5.0,106.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2011,62,Non-knitted apparel,1561429723.0,H3,5.0,5.0,113.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2011,64,Footwear,824186658.0,H3,5.0,5.0,26.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2011,71,"Precious metals, gemstones and jewellery",51308791870.0,H3,3.1132075471698113,5.0,53.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2011,91,Clocks and watches,821235553.0,H3,5.0,5.0,51.0,H3,784,Reporter code identified,True
+ARE,United Arab Emirates,2012,33,"Perfumes, cosmetics and toiletries",3132755125.0,H4,5.0,5.0,29.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2012,42,Leather articles and travel goods,1129812328.0,H4,5.0,5.0,20.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2012,61,Knitted apparel,2561412650.0,H4,5.0,5.0,106.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2012,62,Non-knitted apparel,2392038038.0,H4,5.0,5.0,112.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2012,64,Footwear,1538071783.0,H4,5.0,5.0,25.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2012,71,"Precious metals, gemstones and jewellery",64944791643.0,H4,3.1132075471698113,5.0,53.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2012,91,Clocks and watches,1521808530.0,H4,5.0,5.0,49.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2013,33,"Perfumes, cosmetics and toiletries",2337954267.001,H4,5.0,5.0,29.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2013,42,Leather articles and travel goods,950521131.394,H4,5.0,5.0,20.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2013,61,Knitted apparel,1927313579.448,H4,5.0,5.0,106.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2013,62,Non-knitted apparel,1733828788.644,H4,5.0,5.0,112.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2013,64,Footwear,1150303058.317,H4,5.0,5.0,25.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2013,71,"Precious metals, gemstones and jewellery",60931449611.12,H4,3.1132075471698113,5.0,53.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2013,91,Clocks and watches,1122251386.157,H4,5.0,5.0,49.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2014,33,"Perfumes, cosmetics and toiletries",2607893942.964,H4,5.0,5.0,29.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2014,42,Leather articles and travel goods,1025925946.628,H4,5.0,5.0,20.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2014,61,Knitted apparel,2158014654.463,H4,5.0,5.0,106.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2014,62,Non-knitted apparel,1976126835.489,H4,5.0,5.0,112.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2014,64,Footwear,1313127422.712,H4,5.0,5.0,25.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2014,71,"Precious metals, gemstones and jewellery",49506784355.562,H4,3.1132075471698113,5.0,53.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2014,91,Clocks and watches,1214730309.14,H4,5.0,5.0,49.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2015,33,"Perfumes, cosmetics and toiletries",2520747918.011,H4,5.0,5.0,29.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2015,42,Leather articles and travel goods,953495100.428,H4,5.0,5.0,20.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2015,61,Knitted apparel,2107269589.922,H4,5.0,5.0,106.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2015,62,Non-knitted apparel,1986553622.023,H4,5.0,5.0,112.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2015,64,Footwear,1472813337.953,H4,5.0,5.0,25.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2015,71,"Precious metals, gemstones and jewellery",45213227762.654,H4,3.1132075471698113,5.0,53.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2015,91,Clocks and watches,1117309745.409,H4,5.0,5.0,49.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2016,33,"Perfumes, cosmetics and toiletries",2360158321.193,H4,5.0,5.0,29.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2016,42,Leather articles and travel goods,885944803.571,H4,5.0,5.0,20.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2016,61,Knitted apparel,1825250238.491,H4,5.0,5.0,106.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2016,62,Non-knitted apparel,1741190769.914,H4,5.0,5.0,112.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2016,64,Footwear,1246738571.895,H4,5.0,5.0,25.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2016,71,"Precious metals, gemstones and jewellery",52896621618.83,H4,3.1132075471698113,5.0,53.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2016,91,Clocks and watches,1152018133.682,H4,5.0,5.0,49.0,H4,784,Reporter code identified,True
+ARE,United Arab Emirates,2017,33,"Perfumes, cosmetics and toiletries",3307568287.295,H4,5.0,5.0,29.0,H5,784,Reporter code identified,False
+ARE,United Arab Emirates,2017,42,Leather articles and travel goods,1322925183.211,H4,5.0,5.0,20.0,H5,784,Reporter code identified,False
+ARE,United Arab Emirates,2017,61,Knitted apparel,2770773329.05,H4,5.0,5.0,106.0,H5,784,Reporter code identified,False
+ARE,United Arab Emirates,2017,62,Non-knitted apparel,2472247781.726,H4,5.0,5.0,112.0,H5,784,Reporter code identified,False
+ARE,United Arab Emirates,2017,64,Footwear,2034635608.284,H4,5.0,5.0,25.0,H5,784,Reporter code identified,False
+ARE,United Arab Emirates,2017,71,"Precious metals, gemstones and jewellery",54703380150.581,H4,3.1132075471698113,5.0,53.0,H5,784,Reporter code identified,False
+ARE,United Arab Emirates,2017,91,Clocks and watches,1719223253.248,H4,5.0,5.0,49.0,H5,784,Reporter code identified,False
+ARE,United Arab Emirates,2018,33,"Perfumes, cosmetics and toiletries",3188354443.38,H5,5.0,5.0,29.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2018,42,Leather articles and travel goods,1301456025.248,H5,5.0,5.0,20.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2018,61,Knitted apparel,2431328421.229,H5,5.0,5.0,106.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2018,62,Non-knitted apparel,2172986243.469,H5,5.0,5.0,112.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2018,64,Footwear,1836309994.094,H5,5.0,5.0,25.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2018,71,"Precious metals, gemstones and jewellery",54148098834.476,H5,3.1132075471698113,5.0,53.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2018,91,Clocks and watches,1688604081.055,H5,5.0,5.0,49.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2019,33,"Perfumes, cosmetics and toiletries",3183346841.849,H5,5.0,5.0,29.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2019,42,Leather articles and travel goods,1271323104.348,H5,5.0,5.0,20.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2019,61,Knitted apparel,2344324709.518,H5,5.0,5.0,106.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2019,62,Non-knitted apparel,2094609168.897,H5,5.0,5.0,112.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2019,64,Footwear,2012171162.751,H5,5.0,5.0,25.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2019,71,"Precious metals, gemstones and jewellery",58578936258.931,H5,3.1132075471698113,5.0,53.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2019,91,Clocks and watches,1777421704.23,H5,5.0,5.0,49.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2020,33,"Perfumes, cosmetics and toiletries",2545455516.04,H5,5.0,5.0,29.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2020,42,Leather articles and travel goods,892714503.035,H5,5.0,5.0,20.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2020,61,Knitted apparel,1868596546.985,H5,5.0,5.0,106.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2020,62,Non-knitted apparel,1648818014.954,H5,5.0,5.0,112.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2020,64,Footwear,1444322787.362,H5,5.0,5.0,25.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2020,71,"Precious metals, gemstones and jewellery",52464361756.204,H5,3.1132075471698113,5.0,53.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2020,91,Clocks and watches,1335502026.602,H5,5.0,5.0,49.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2021,33,"Perfumes, cosmetics and toiletries",3129454158.135,H5,5.0,5.0,29.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2021,42,Leather articles and travel goods,1311713814.613,H5,5.0,5.0,20.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2021,61,Knitted apparel,2720195975.587,H5,5.0,5.0,106.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2021,62,Non-knitted apparel,2190266493.04,H5,5.0,5.0,112.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2021,64,Footwear,1959480991.332,H5,5.0,5.0,25.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2021,71,"Precious metals, gemstones and jewellery",73922806976.068,H5,3.1132075471698113,5.0,53.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2021,91,Clocks and watches,1949527000.96,H5,5.0,5.0,49.0,H5,784,Reporter code identified,True
+ARE,United Arab Emirates,2022,33,"Perfumes, cosmetics and toiletries",3889479303.571,H6,5.0,5.0,29.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2022,42,Leather articles and travel goods,1779650855.425,H6,5.0,5.0,20.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2022,61,Knitted apparel,3377296616.229,H6,5.0,5.0,106.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2022,62,Non-knitted apparel,2831673691.202,H6,5.0,5.0,104.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2022,64,Footwear,2730754573.021,H6,5.0,5.0,25.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2022,71,"Precious metals, gemstones and jewellery",91573671569.082,H6,3.1818181818181817,5.0,55.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2022,91,Clocks and watches,2211330785.753,H6,5.0,5.0,48.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2023,33,"Perfumes, cosmetics and toiletries",4618688821.743,H6,5.0,5.0,29.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2023,42,Leather articles and travel goods,2078411474.118,H6,5.0,5.0,20.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2023,61,Knitted apparel,3461011592.155,H6,5.0,5.0,106.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2023,62,Non-knitted apparel,3145699396.894,H6,5.0,5.0,104.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2023,64,Footwear,3176541844.983,H6,5.0,5.0,25.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2023,71,"Precious metals, gemstones and jewellery",114875892578.283,H6,3.1818181818181817,5.0,55.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2023,91,Clocks and watches,2726489626.782,H6,5.0,5.0,48.0,H6,784,Reporter code identified,True
+ARE,United Arab Emirates,2024,33,"Perfumes, cosmetics and toiletries",,,,,,,,,
+ARE,United Arab Emirates,2024,42,Leather articles and travel goods,,,,,,,,,
+ARE,United Arab Emirates,2024,61,Knitted apparel,,,,,,,,,
+ARE,United Arab Emirates,2024,62,Non-knitted apparel,,,,,,,,,
+ARE,United Arab Emirates,2024,64,Footwear,,,,,,,,,
+ARE,United Arab Emirates,2024,71,"Precious metals, gemstones and jewellery",,,,,,,,,
+ARE,United Arab Emirates,2024,91,Clocks and watches,,,,,,,,,
+CHE,Switzerland,2010,33,"Perfumes, cosmetics and toiletries",1166926463.0,H3,0.0,0.0,29.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2010,42,Leather articles and travel goods,868609524.0,H3,0.0,0.0,20.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2010,61,Knitted apparel,2186079365.0,H3,0.0,0.0,106.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2010,62,Non-knitted apparel,2721439176.0,H3,0.0,0.0,113.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2010,64,Footwear,1221568587.0,H3,0.0,0.0,26.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2010,71,"Precious metals, gemstones and jewellery",16258680491.0,H3,0.0,0.0,53.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2010,91,Clocks and watches,2540314822.0,H3,0.0,0.0,51.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2011,33,"Perfumes, cosmetics and toiletries",1394649399.0,H3,0.0,0.0,29.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2011,42,Leather articles and travel goods,1042469230.0,H3,0.0,0.0,20.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2011,61,Knitted apparel,2543358830.0,H3,0.0,0.0,106.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2011,62,Non-knitted apparel,3153882980.0,H3,0.0,0.0,113.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2011,64,Footwear,1446194073.0,H3,0.0,0.0,26.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2011,71,"Precious metals, gemstones and jewellery",19487262389.0,H3,0.0,0.0,53.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2011,91,Clocks and watches,3393516021.0,H3,0.0,0.0,51.0,H3,756,Reporter code identified,True
+CHE,Switzerland,2012,33,"Perfumes, cosmetics and toiletries",1297359772.563,H4,0.0,0.0,29.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2012,42,Leather articles and travel goods,1018223503.159,H4,0.0,0.0,20.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2012,61,Knitted apparel,2387928817.736,H4,0.0,0.0,106.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2012,62,Non-knitted apparel,2928453072.931,H4,0.0,0.0,112.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2012,64,Footwear,1411889054.374,H4,0.0,0.0,25.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2012,71,"Precious metals, gemstones and jewellery",114331059440.337,H4,0.0,0.0,53.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2012,91,Clocks and watches,3583026991.016,H4,0.0,0.0,49.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2013,33,"Perfumes, cosmetics and toiletries",1335572382.873,H4,0.0,0.0,29.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2013,42,Leather articles and travel goods,1074559794.319,H4,0.0,0.0,20.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2013,61,Knitted apparel,2460285067.264,H4,0.0,0.0,106.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2013,62,Non-knitted apparel,2997835679.268,H4,0.0,0.0,112.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2013,64,Footwear,1463971552.278,H4,0.0,0.0,25.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2013,71,"Precious metals, gemstones and jewellery",136395643018.88,H4,0.0,0.0,53.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2013,91,Clocks and watches,3757138529.539,H4,0.0,0.0,49.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2014,33,"Perfumes, cosmetics and toiletries",1431988722.778,H4,0.0,0.0,29.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2014,42,Leather articles and travel goods,1179099748.451,H4,0.0,0.0,20.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2014,61,Knitted apparel,2528390332.139,H4,0.0,0.0,106.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2014,62,Non-knitted apparel,3141718320.887,H4,0.0,0.0,112.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2014,64,Footwear,1585492802.137,H4,0.0,0.0,25.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2014,71,"Precious metals, gemstones and jewellery",88163619758.577,H4,0.0,0.0,53.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2014,91,Clocks and watches,4099708726.375,H4,0.0,0.0,49.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2015,33,"Perfumes, cosmetics and toiletries",1290463449.791,H4,0.0,0.0,29.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2015,42,Leather articles and travel goods,1102360567.811,H4,0.0,0.0,20.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2015,61,Knitted apparel,2264385004.317,H4,0.0,0.0,106.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2015,62,Non-knitted apparel,2904720044.572,H4,0.0,0.0,112.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2015,64,Footwear,1580885480.527,H4,0.0,0.0,25.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2015,71,"Precious metals, gemstones and jewellery",86336991258.475,H4,0.0,0.0,53.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2015,91,Clocks and watches,4001215129.652,H4,0.0,0.0,49.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2016,33,"Perfumes, cosmetics and toiletries",1319453687.274,H4,0.0,0.0,29.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2016,42,Leather articles and travel goods,1146345760.171,H4,0.0,0.0,20.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2016,61,Knitted apparel,2394206942.244,H4,0.0,0.0,106.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2016,62,Non-knitted apparel,3135886914.932,H4,0.0,0.0,112.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2016,64,Footwear,1741628082.603,H4,0.0,0.0,25.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2016,71,"Precious metals, gemstones and jewellery",100729290496.526,H4,0.0,0.0,53.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2016,91,Clocks and watches,3919598636.002,H4,0.0,0.0,49.0,H4,756,Reporter code identified,True
+CHE,Switzerland,2017,33,"Perfumes, cosmetics and toiletries",1382673347.509,H5,0.0,0.0,29.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2017,42,Leather articles and travel goods,1224085470.129,H5,0.0,0.0,20.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2017,61,Knitted apparel,2713205765.686,H5,0.0,0.0,106.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2017,62,Non-knitted apparel,3572295293.254,H5,0.0,0.0,112.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2017,64,Footwear,1998374463.031,H5,0.0,0.0,25.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2017,71,"Precious metals, gemstones and jewellery",88847050524.495,H5,0.0,0.0,53.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2017,91,Clocks and watches,3595184520.648,H5,0.0,0.0,49.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2018,33,"Perfumes, cosmetics and toiletries",1485436034.954,H5,0.0,0.0,29.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2018,42,Leather articles and travel goods,1449150370.858,H5,0.0,0.0,20.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2018,61,Knitted apparel,3017853415.431,H5,0.0,0.0,106.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2018,62,Non-knitted apparel,4067732701.183,H5,0.0,0.0,112.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2018,64,Footwear,2252849305.181,H5,0.0,0.0,25.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2018,71,"Precious metals, gemstones and jewellery",86105023116.624,H5,0.0,0.0,53.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2018,91,Clocks and watches,4096958367.314,H5,0.0,0.0,49.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2019,33,"Perfumes, cosmetics and toiletries",1463468540.007,H5,0.0,0.0,29.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2019,42,Leather articles and travel goods,1421128269.692,H5,0.0,0.0,20.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2019,61,Knitted apparel,3124870497.343,H5,0.0,0.0,106.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2019,62,Non-knitted apparel,4132781101.761,H5,0.0,0.0,112.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2019,64,Footwear,2302646999.9,H5,0.0,0.0,25.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2019,71,"Precious metals, gemstones and jewellery",85807670414.225,H5,0.0,0.0,53.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2019,91,Clocks and watches,3812216774.66,H5,0.0,0.0,49.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2020,33,"Perfumes, cosmetics and toiletries",1486400689.916,H5,0.0,0.0,29.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2020,42,Leather articles and travel goods,1306540387.888,H5,0.0,0.0,20.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2020,61,Knitted apparel,3330627000.288,H5,0.0,0.0,106.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2020,62,Non-knitted apparel,4158019018.064,H5,0.0,0.0,112.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2020,64,Footwear,2218924851.083,H5,0.0,0.0,25.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2020,71,"Precious metals, gemstones and jewellery",103800818281.208,H5,0.0,0.0,53.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2020,91,Clocks and watches,2782865968.055,H5,0.0,0.0,49.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2021,33,"Perfumes, cosmetics and toiletries",1698782630.528,H5,0.0,0.0,29.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2021,42,Leather articles and travel goods,1346396309.659,H5,0.0,0.0,20.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2021,61,Knitted apparel,3869106823.828,H5,0.0,0.0,106.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2021,62,Non-knitted apparel,4422380612.003,H5,0.0,0.0,112.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2021,64,Footwear,2328894301.102,H5,0.0,0.0,25.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2021,71,"Precious metals, gemstones and jewellery",109873271176.001,H5,0.0,0.0,53.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2021,91,Clocks and watches,3585303881.878,H5,0.0,0.0,49.0,H5,756,Reporter code identified,True
+CHE,Switzerland,2022,33,"Perfumes, cosmetics and toiletries",1750995100.547,H6,0.0,0.0,29.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2022,42,Leather articles and travel goods,1398528604.815,H6,0.0,0.0,20.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2022,61,Knitted apparel,3844074934.671,H6,0.0,0.0,106.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2022,62,Non-knitted apparel,4315565521.959,H6,0.0,0.0,104.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2022,64,Footwear,2326848644.114,H6,0.0,0.0,25.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2022,71,"Precious metals, gemstones and jewellery",117703359207.047,H6,0.0,0.0,55.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2022,91,Clocks and watches,3739845755.369,H6,0.0,0.0,48.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2023,33,"Perfumes, cosmetics and toiletries",1881332609.873,H6,0.0,0.0,29.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2023,42,Leather articles and travel goods,1456652015.99,H6,0.0,0.0,20.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2023,61,Knitted apparel,3814740804.954,H6,0.0,0.0,106.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2023,62,Non-knitted apparel,4557176224.849,H6,0.0,0.0,104.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2023,64,Footwear,2377355098.829,H6,0.0,0.0,25.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2023,71,"Precious metals, gemstones and jewellery",121973725607.828,H6,0.0,0.0,55.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2023,91,Clocks and watches,3931487674.69,H6,0.0,0.0,48.0,H6,756,Reporter code identified,True
+CHE,Switzerland,2024,33,"Perfumes, cosmetics and toiletries",2033597434.278,H6,,,,,,,
+CHE,Switzerland,2024,42,Leather articles and travel goods,1402525534.033,H6,,,,,,,
+CHE,Switzerland,2024,61,Knitted apparel,3749556194.938,H6,,,,,,,
+CHE,Switzerland,2024,62,Non-knitted apparel,4504819987.84,H6,,,,,,,
+CHE,Switzerland,2024,64,Footwear,2329998610.694,H6,,,,,,,
+CHE,Switzerland,2024,71,"Precious metals, gemstones and jewellery",124116489462.48,H6,,,,,,,
+CHE,Switzerland,2024,91,Clocks and watches,3680122300.208,H6,,,,,,,
+FRA,France,2010,33,"Perfumes, cosmetics and toiletries",4933222023.0,H3,2.6304597566867707,1.45000004768372,29.0,H3,250,Reporter code identified,True
+FRA,France,2010,42,Leather articles and travel goods,3216012886.0,H3,4.366666853427887,3.8500000238418597,20.0,H3,250,Reporter code identified,True
+FRA,France,2010,61,Knitted apparel,9991443107.0,H3,11.683930837883139,12.0,106.0,H3,250,Reporter code identified,True
+FRA,France,2010,62,Non-knitted apparel,10365117463.0,H3,11.31238938643869,12.0,113.0,H3,250,Reporter code identified,True
+FRA,France,2010,64,Footwear,5998870659.0,H3,10.745304300234872,8.0,26.0,H3,250,Reporter code identified,True
+FRA,France,2010,71,"Precious metals, gemstones and jewellery",4418632286.0,H3,0.5974842759798159,0.0,53.0,H3,250,Reporter code identified,True
+FRA,France,2010,91,Clocks and watches,1988405604.0,H3,2.6686274187237626,2.70000004768372,51.0,H3,250,Reporter code identified,True
+FRA,France,2011,33,"Perfumes, cosmetics and toiletries",5603847902.0,H3,2.6304597566867707,1.45000004768372,29.0,H3,250,Reporter code identified,True
+FRA,France,2011,42,Leather articles and travel goods,4107552793.0,H3,4.38333352804184,3.8500000238418597,20.0,H3,250,Reporter code identified,True
+FRA,France,2011,61,Knitted apparel,11375748368.0,H3,11.683930837883139,12.0,106.0,H3,250,Reporter code identified,True
+FRA,France,2011,62,Non-knitted apparel,11834463115.0,H3,11.31238938643869,12.0,113.0,H3,250,Reporter code identified,True
+FRA,France,2011,64,Footwear,6866360911.0,H3,10.745304300234872,8.0,26.0,H3,250,Reporter code identified,True
+FRA,France,2011,71,"Precious metals, gemstones and jewellery",6061345675.0,H3,0.589622641509434,0.0,53.0,H3,250,Reporter code identified,True
+FRA,France,2011,91,Clocks and watches,2622004833.0,H3,2.6686274187237626,2.70000004768372,51.0,H3,250,Reporter code identified,True
+FRA,France,2012,33,"Perfumes, cosmetics and toiletries",5386739763.0,H4,2.6304597566867707,1.45000004768372,29.0,H4,250,Reporter code identified,True
+FRA,France,2012,42,Leather articles and travel goods,4345984064.0,H4,4.383333384990692,3.8500000238418597,20.0,H4,250,Reporter code identified,True
+FRA,France,2012,61,Knitted apparel,10090810943.0,H4,11.68393080189543,12.0,106.0,H4,250,Reporter code identified,True
+FRA,France,2012,62,Non-knitted apparel,10689397203.0,H4,11.306250005960464,12.0,112.0,H4,250,Reporter code identified,True
+FRA,France,2012,64,Footwear,6510819937.0,H4,11.055116472244267,8.0,25.0,H4,250,Reporter code identified,True
+FRA,France,2012,71,"Precious metals, gemstones and jewellery",6408290378.0,H4,0.589622641509434,0.0,53.0,H4,250,Reporter code identified,True
+FRA,France,2012,91,Clocks and watches,2867708940.0,H4,2.626530581591082,2.70000004768372,49.0,H4,250,Reporter code identified,True
+FRA,France,2013,33,"Perfumes, cosmetics and toiletries",5630224244.0,H4,2.6304597566867707,1.45000004768372,29.0,H4,250,Reporter code identified,True
+FRA,France,2013,42,Leather articles and travel goods,4307801247.0,H4,4.366666853427887,3.8500000238418597,20.0,H4,250,Reporter code identified,True
+FRA,France,2013,61,Knitted apparel,10788882854.0,H4,11.683930837883139,12.0,106.0,H4,250,Reporter code identified,True
+FRA,France,2013,62,Non-knitted apparel,11238860858.0,H4,11.306250005960464,12.0,112.0,H4,250,Reporter code identified,True
+FRA,France,2013,64,Footwear,7081525058.0,H4,11.056888875961308,8.0,25.0,H4,250,Reporter code identified,True
+FRA,France,2013,71,"Precious metals, gemstones and jewellery",6771649277.0,H4,0.589622641509434,0.0,53.0,H4,250,Reporter code identified,True
+FRA,France,2013,91,Clocks and watches,3066672771.0,H4,2.626530581591082,2.70000004768372,49.0,H4,250,Reporter code identified,True
+FRA,France,2014,33,"Perfumes, cosmetics and toiletries",5760614504.0,H4,2.5181034392323993,1.45000004768372,29.0,H4,250,Reporter code identified,True
+FRA,France,2014,42,Leather articles and travel goods,4614927082.0,H4,4.38333352804184,3.8500000238418597,20.0,H4,250,Reporter code identified,True
+FRA,France,2014,61,Knitted apparel,11422725872.0,H4,11.677641526708063,12.0,106.0,H4,250,Reporter code identified,True
+FRA,France,2014,62,Non-knitted apparel,11915726981.0,H4,11.306250005960464,12.0,112.0,H4,250,Reporter code identified,True
+FRA,France,2014,64,Footwear,7668062064.0,H4,11.056888875961308,8.0,25.0,H4,250,Reporter code identified,True
+FRA,France,2014,71,"Precious metals, gemstones and jewellery",7267562644.0,H4,0.589622641509434,0.0,53.0,H4,250,Reporter code identified,True
+FRA,France,2014,91,Clocks and watches,3271616208.0,H4,2.419387722501951,2.70000004768372,49.0,H4,250,Reporter code identified,True
+FRA,France,2015,33,"Perfumes, cosmetics and toiletries",5299605173.0,H4,2.5181034392323993,1.45000004768372,29.0,H4,250,Reporter code identified,True
+FRA,France,2015,42,Leather articles and travel goods,4188794754.0,H4,4.38333352804184,3.8500000238418597,20.0,H4,250,Reporter code identified,True
+FRA,France,2015,61,Knitted apparel,10306005408.0,H4,11.677641526708063,12.0,106.0,H4,250,Reporter code identified,True
+FRA,France,2015,62,Non-knitted apparel,11162760290.0,H4,11.306250005960464,12.0,112.0,H4,250,Reporter code identified,True
+FRA,France,2015,64,Footwear,7152015148.0,H4,11.056888875961308,8.0,25.0,H4,250,Reporter code identified,True
+FRA,France,2015,71,"Precious metals, gemstones and jewellery",6953735481.0,H4,0.589622641509434,0.0,53.0,H4,250,Reporter code identified,True
+FRA,France,2015,91,Clocks and watches,3401646063.0,H4,2.4193877127705807,2.70000004768372,49.0,H4,250,Reporter code identified,True
+FRA,France,2016,33,"Perfumes, cosmetics and toiletries",5490805535.0,H4,2.5181034392323993,1.45000004768372,29.0,H4,250,Reporter code identified,True
+FRA,France,2016,42,Leather articles and travel goods,4256743530.0,H4,4.38333352804184,3.8500000238418597,20.0,H4,250,Reporter code identified,True
+FRA,France,2016,61,Knitted apparel,10282560419.0,H4,11.677641526708063,12.0,106.0,H4,250,Reporter code identified,True
+FRA,France,2016,62,Non-knitted apparel,11235711290.0,H4,11.306250005960464,12.0,112.0,H4,250,Reporter code identified,True
+FRA,France,2016,64,Footwear,7396063868.0,H4,11.056888875961308,8.0,25.0,H4,250,Reporter code identified,True
+FRA,France,2016,71,"Precious metals, gemstones and jewellery",7137570004.0,H4,0.589622641509434,0.0,53.0,H4,250,Reporter code identified,True
+FRA,France,2016,91,Clocks and watches,2997963401.0,H4,2.4193877127705807,2.70000004768372,49.0,H4,250,Reporter code identified,True
+FRA,France,2017,33,"Perfumes, cosmetics and toiletries",5866945322.418,H5,2.5181034392323993,1.45000004768372,29.0,H5,250,Reporter code identified,True
+FRA,France,2017,42,Leather articles and travel goods,4707304195.296,H5,4.38333352804184,3.8500000238418597,20.0,H5,250,Reporter code identified,True
+FRA,France,2017,61,Knitted apparel,10797197154.448,H5,11.677641526708063,12.0,106.0,H5,250,Reporter code identified,True
+FRA,France,2017,62,Non-knitted apparel,11721898114.642,H5,11.306250005960464,12.0,112.0,H5,250,Reporter code identified,True
+FRA,France,2017,64,Footwear,7963605807.116,H5,11.054888830184941,8.0,25.0,H5,250,Reporter code identified,True
+FRA,France,2017,71,"Precious metals, gemstones and jewellery",7656067119.058,H5,0.589622641509434,0.0,53.0,H5,250,Reporter code identified,True
+FRA,France,2017,91,Clocks and watches,3104378306.923,H5,2.4193877127705807,2.70000004768372,49.0,H5,250,Reporter code identified,True
+FRA,France,2018,33,"Perfumes, cosmetics and toiletries",6335098799.106,H5,2.6304597566867707,1.45000004768372,29.0,H5,250,Reporter code identified,True
+FRA,France,2018,42,Leather articles and travel goods,5200561617.684,H5,4.383333384990692,3.8500000238418597,20.0,H5,250,Reporter code identified,True
+FRA,France,2018,61,Knitted apparel,11724282655.098,H5,11.677641490720353,12.0,106.0,H5,250,Reporter code identified,True
+FRA,France,2018,62,Non-knitted apparel,12572559748.226,H5,11.306250005960464,12.0,112.0,H5,250,Reporter code identified,True
+FRA,France,2018,64,Footwear,8500841604.465,H5,11.054888830184941,8.0,25.0,H5,250,Reporter code identified,True
+FRA,France,2018,71,"Precious metals, gemstones and jewellery",8341493369.224,H5,0.589622641509434,0.0,53.0,H5,250,Reporter code identified,True
+FRA,France,2018,91,Clocks and watches,3071574810.719,H5,2.626530571859712,2.70000004768372,49.0,H5,250,Reporter code identified,True
+FRA,France,2019,33,"Perfumes, cosmetics and toiletries",6419559049.717,H5,2.6304597566867707,1.45000004768372,29.0,H5,250,Reporter code identified,True
+FRA,France,2019,42,Leather articles and travel goods,5443269309.321,H5,4.383333384990692,3.8500000238418597,20.0,H5,250,Reporter code identified,True
+FRA,France,2019,61,Knitted apparel,11580398428.214,H5,11.677641490720353,12.0,106.0,H5,250,Reporter code identified,True
+FRA,France,2019,62,Non-knitted apparel,12371269072.013,H5,11.306250005960464,12.0,112.0,H5,250,Reporter code identified,True
+FRA,France,2019,64,Footwear,8436934607.297,H5,11.054888830184941,8.0,25.0,H5,250,Reporter code identified,True
+FRA,France,2019,71,"Precious metals, gemstones and jewellery",9570177216.602,H5,0.589622641509434,0.0,53.0,H5,250,Reporter code identified,True
+FRA,France,2019,91,Clocks and watches,3163401198.475,H5,2.626530571859712,2.70000004768372,49.0,H5,250,Reporter code identified,True
+FRA,France,2020,33,"Perfumes, cosmetics and toiletries",5957276829.296,H5,2.5181034392323993,1.45000004768372,29.0,H5,250,Reporter code identified,True
+FRA,France,2020,42,Leather articles and travel goods,4374343145.688,H5,4.383333384990692,3.8500000238418597,20.0,H5,250,Reporter code identified,True
+FRA,France,2020,61,Knitted apparel,10349465857.035,H5,11.677641490720353,12.0,106.0,H5,250,Reporter code identified,True
+FRA,France,2020,62,Non-knitted apparel,11195589731.926,H5,11.306250005960464,12.0,112.0,H5,250,Reporter code identified,True
+FRA,France,2020,64,Footwear,7537017748.764,H5,11.059150743484501,8.0,25.0,H5,250,Reporter code identified,True
+FRA,France,2020,71,"Precious metals, gemstones and jewellery",9517769290.509,H5,0.589622641509434,0.0,53.0,H5,250,Reporter code identified,True
+FRA,France,2020,91,Clocks and watches,2296441246.411,H5,2.4193877127705807,2.70000004768372,49.0,H5,250,Reporter code identified,True
+FRA,France,2021,33,"Perfumes, cosmetics and toiletries",6807146975.027,H5,2.5181034392323993,1.45000004768372,29.0,H5,250,Reporter code identified,True
+FRA,France,2021,42,Leather articles and travel goods,5111784213.082,H5,4.383333384990692,3.8500000238418597,20.0,H5,250,Reporter code identified,True
+FRA,France,2021,61,Knitted apparel,12233114347.803,H5,11.677641490720353,12.0,106.0,H5,250,Reporter code identified,True
+FRA,France,2021,62,Non-knitted apparel,12082481134.777,H5,11.306250005960464,12.0,112.0,H5,250,Reporter code identified,True
+FRA,France,2021,64,Footwear,8555548408.389,H5,11.059150743484501,8.0,25.0,H5,250,Reporter code identified,True
+FRA,France,2021,71,"Precious metals, gemstones and jewellery",11193393347.224,H5,0.589622641509434,0.0,53.0,H5,250,Reporter code identified,True
+FRA,France,2021,91,Clocks and watches,2834257280.631,H5,2.4193877127705807,2.70000004768372,49.0,H5,250,Reporter code identified,True
+FRA,France,2022,33,"Perfumes, cosmetics and toiletries",7107348713.98,H6,2.3893678147217323,1.45000004768372,29.0,H6,250,Reporter code identified,True
+FRA,France,2022,42,Leather articles and travel goods,5594215546.142,H6,4.589999997615815,3.8500000238418597,20.0,H6,250,Reporter code identified,True
+FRA,France,2022,61,Knitted apparel,14105266121.408,H6,11.6737421233699,12.0,106.0,H6,250,Reporter code identified,True
+FRA,France,2022,62,Non-knitted apparel,13318169474.799,H6,11.252884621803577,12.0,104.0,H6,250,Reporter code identified,True
+FRA,France,2022,64,Footwear,9560220377.712,H6,11.051010046005253,8.0,25.0,H6,250,Reporter code identified,True
+FRA,France,2022,71,"Precious metals, gemstones and jewellery",13513633134.68,H6,0.5681818181818182,0.0,55.0,H6,250,Reporter code identified,True
+FRA,France,2022,91,Clocks and watches,3301921331.789,H6,2.5395832856496194,3.20000004768372,48.0,H6,250,Reporter code identified,True
+FRA,France,2023,33,"Perfumes, cosmetics and toiletries",8302539005.969,H6,2.3893678147217323,1.45000004768372,29.0,H6,250,Reporter code identified,True
+FRA,France,2023,42,Leather articles and travel goods,5755963313.601,H6,4.589999997615815,3.8500000238418597,20.0,H6,250,Reporter code identified,True
+FRA,France,2023,61,Knitted apparel,12845651928.387,H6,11.6737421233699,12.0,106.0,H6,250,Reporter code identified,True
+FRA,France,2023,62,Non-knitted apparel,13114368718.68,H6,11.252884621803577,12.0,104.0,H6,250,Reporter code identified,True
+FRA,France,2023,64,Footwear,9374231554.755,H6,11.051010046005253,8.0,25.0,H6,250,Reporter code identified,True
+FRA,France,2023,71,"Precious metals, gemstones and jewellery",14884602039.592,H6,0.5681818181818182,0.0,55.0,H6,250,Reporter code identified,True
+FRA,France,2023,91,Clocks and watches,3689105883.069,H6,2.5395832856496194,3.20000004768372,48.0,H6,250,Reporter code identified,True
+FRA,France,2024,33,"Perfumes, cosmetics and toiletries",8801579995.611,H6,,,,,,,
+FRA,France,2024,42,Leather articles and travel goods,5663641791.043,H6,,,,,,,
+FRA,France,2024,61,Knitted apparel,12591399334.306,H6,,,,,,,
+FRA,France,2024,62,Non-knitted apparel,12932019067.237,H6,,,,,,,
+FRA,France,2024,64,Footwear,9109262894.391,H6,,,,,,,
+FRA,France,2024,71,"Precious metals, gemstones and jewellery",15169413171.301,H6,,,,,,,
+FRA,France,2024,91,Clocks and watches,3740185337.724,H6,,,,,,,
+GBR,United Kingdom,2010,33,"Perfumes, cosmetics and toiletries",5344177257.0,H3,2.6304597566867707,1.45000004768372,29.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2010,42,Leather articles and travel goods,2979039536.0,H3,4.366666853427887,3.8500000238418597,20.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2010,61,Knitted apparel,12654777967.0,H3,11.683930837883139,12.0,106.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2010,62,Non-knitted apparel,12504611556.0,H3,11.31238938643869,12.0,113.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2010,64,Footwear,6118091730.0,H3,10.745304300234872,8.0,26.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2010,71,"Precious metals, gemstones and jewellery",55965840620.0,H3,0.5974842759798159,0.0,53.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2010,91,Clocks and watches,1279413283.0,H3,2.6686274187237626,2.70000004768372,51.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2011,33,"Perfumes, cosmetics and toiletries",5767617198.0,H3,2.6304597566867707,1.45000004768372,29.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2011,42,Leather articles and travel goods,3343748756.0,H3,4.38333352804184,3.8500000238418597,20.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2011,61,Knitted apparel,13844267535.0,H3,11.683930837883139,12.0,106.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2011,62,Non-knitted apparel,14154250294.0,H3,11.31238938643869,12.0,113.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2011,64,Footwear,6517977460.0,H3,10.745304300234872,8.0,26.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2011,71,"Precious metals, gemstones and jewellery",71088573221.0,H3,0.589622641509434,0.0,53.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2011,91,Clocks and watches,1543738973.0,H3,2.6686274187237626,2.70000004768372,51.0,H3,918,EU aggregate,True
+GBR,United Kingdom,2012,33,"Perfumes, cosmetics and toiletries",5682693074.0,H4,2.6304597566867707,1.45000004768372,29.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2012,42,Leather articles and travel goods,3223362106.0,H4,4.383333384990692,3.8500000238418597,20.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2012,61,Knitted apparel,11958430919.0,H4,11.68393080189543,12.0,106.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2012,62,Non-knitted apparel,11796525559.0,H4,11.306250005960464,12.0,112.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2012,64,Footwear,6080710483.0,H4,11.055116472244267,8.0,25.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2012,71,"Precious metals, gemstones and jewellery",83829303953.0,H4,0.589622641509434,0.0,53.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2012,91,Clocks and watches,1540179983.0,H4,2.626530581591082,2.70000004768372,49.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2013,33,"Perfumes, cosmetics and toiletries",6164368713.0,H4,2.6304597566867707,1.45000004768372,29.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2013,42,Leather articles and travel goods,3434148560.0,H4,4.366666853427887,3.8500000238418597,20.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2013,61,Knitted apparel,12830510385.0,H4,11.683930837883139,12.0,106.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2013,62,Non-knitted apparel,12192893256.0,H4,11.306250005960464,12.0,112.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2013,64,Footwear,6427590809.0,H4,11.056888875961308,8.0,25.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2013,71,"Precious metals, gemstones and jewellery",36832533305.0,H4,0.589622641509434,0.0,53.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2013,91,Clocks and watches,1715959106.0,H4,2.626530581591082,2.70000004768372,49.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2014,33,"Perfumes, cosmetics and toiletries",6618061785.0,H4,2.5181034392323993,1.45000004768372,29.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2014,42,Leather articles and travel goods,3797250525.0,H4,4.38333352804184,3.8500000238418597,20.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2014,61,Knitted apparel,14045357137.0,H4,11.677641526708063,12.0,106.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2014,62,Non-knitted apparel,13507497117.0,H4,11.306250005960464,12.0,112.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2014,64,Footwear,7217194421.0,H4,11.056888875961308,8.0,25.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2014,71,"Precious metals, gemstones and jewellery",36088165548.0,H4,0.589622641509434,0.0,53.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2014,91,Clocks and watches,1883409830.0,H4,2.419387722501951,2.70000004768372,49.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2015,33,"Perfumes, cosmetics and toiletries",6428264845.0,H4,2.5181034392323993,1.45000004768372,29.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2015,42,Leather articles and travel goods,3649009097.0,H4,4.38333352804184,3.8500000238418597,20.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2015,61,Knitted apparel,13395654388.0,H4,11.677641526708063,12.0,106.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2015,62,Non-knitted apparel,13134537541.0,H4,11.306250005960464,12.0,112.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2015,64,Footwear,7322154251.0,H4,11.056888875961308,8.0,25.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2015,71,"Precious metals, gemstones and jewellery",32072910106.0,H4,0.589622641509434,0.0,53.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2015,91,Clocks and watches,2098812564.0,H4,2.4193877127705807,2.70000004768372,49.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2016,33,"Perfumes, cosmetics and toiletries",6231304062.0,H4,2.5181034392323993,1.45000004768372,29.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2016,42,Leather articles and travel goods,3479078717.0,H4,4.38333352804184,3.8500000238418597,20.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2016,61,Knitted apparel,12434889069.0,H4,11.677641526708063,12.0,106.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2016,62,Non-knitted apparel,12081878424.0,H4,11.306250005960464,12.0,112.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2016,64,Footwear,6675546849.0,H4,11.056888875961308,8.0,25.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2016,71,"Precious metals, gemstones and jewellery",70819612220.0,H4,0.589622641509434,0.0,53.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2016,91,Clocks and watches,1989959778.0,H4,2.4193877127705807,2.70000004768372,49.0,H4,918,EU aggregate,True
+GBR,United Kingdom,2017,33,"Perfumes, cosmetics and toiletries",6584322109.627,H5,2.5181034392323993,1.45000004768372,29.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2017,42,Leather articles and travel goods,3540097825.215,H5,4.38333352804184,3.8500000238418597,20.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2017,61,Knitted apparel,12504993243.612,H5,11.677641526708063,12.0,106.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2017,62,Non-knitted apparel,11730327023.859,H5,11.306250005960464,12.0,112.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2017,64,Footwear,6792457169.353,H5,11.054888830184941,8.0,25.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2017,71,"Precious metals, gemstones and jewellery",49630378605.821,H5,0.589622641509434,0.0,53.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2017,91,Clocks and watches,2001999332.706,H5,2.4193877127705807,2.70000004768372,49.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2018,33,"Perfumes, cosmetics and toiletries",6848989919.227,H5,2.6304597566867707,1.45000004768372,29.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2018,42,Leather articles and travel goods,3813062590.551,H5,4.383333384990692,3.8500000238418597,20.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2018,61,Knitted apparel,13048094449.563,H5,11.677641490720353,12.0,106.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2018,62,Non-knitted apparel,11959083319.009,H5,11.306250005960464,12.0,112.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2018,64,Footwear,6890037617.52,H5,11.054888830184941,8.0,25.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2018,71,"Precious metals, gemstones and jewellery",40140780192.547,H5,0.589622641509434,0.0,53.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2018,91,Clocks and watches,1999784233.051,H5,2.626530571859712,2.70000004768372,49.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2019,33,"Perfumes, cosmetics and toiletries",6545387316.328,H5,2.6304597566867707,1.45000004768372,29.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2019,42,Leather articles and travel goods,3780032276.565,H5,4.383333384990692,3.8500000238418597,20.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2019,61,Knitted apparel,13018417973.791,H5,11.677641490720353,12.0,106.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2019,62,Non-knitted apparel,11887651155.688,H5,11.306250005960464,12.0,112.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2019,64,Footwear,6928184951.896,H5,11.054888830184941,8.0,25.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2019,71,"Precious metals, gemstones and jewellery",89132281611.993,H5,0.589622641509434,0.0,53.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2019,91,Clocks and watches,2034189879.916,H5,2.626530571859712,2.70000004768372,49.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2020,33,"Perfumes, cosmetics and toiletries",5942599230.577,H5,2.5181034392323993,1.45000004768372,29.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2020,42,Leather articles and travel goods,2822431625.518,H5,4.383333384990692,3.8500000238418597,20.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2020,61,Knitted apparel,11092496854.818,H5,11.677641490720353,12.0,106.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2020,62,Non-knitted apparel,11863126378.82,H5,11.306250005960464,12.0,112.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2020,64,Footwear,5812027691.682,H5,11.059150743484501,8.0,25.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2020,71,"Precious metals, gemstones and jewellery",108359253054.002,H5,0.589622641509434,0.0,53.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2020,91,Clocks and watches,1560122759.112,H5,2.4193877127705807,2.70000004768372,49.0,H5,918,EU aggregate,True
+GBR,United Kingdom,2021,33,"Perfumes, cosmetics and toiletries",6282940882.155,H5,1.3793103448275863,0.0,29.0,H5,826,Reporter code identified,True
+GBR,United Kingdom,2021,42,Leather articles and travel goods,2950611980.095,H5,3.1976190447807316,2.333333373069765,20.0,H5,826,Reporter code identified,True
+GBR,United Kingdom,2021,61,Knitted apparel,11983737470.711,H5,11.627672951176482,12.0,106.0,H5,826,Reporter code identified,True
+GBR,United Kingdom,2021,62,Non-knitted apparel,8879265612.322,H5,11.25,12.0,112.0,H5,826,Reporter code identified,True
+GBR,United Kingdom,2021,64,Footwear,5178178747.55,H5,10.165904760360718,8.0,25.0,H5,826,Reporter code identified,True
+GBR,United Kingdom,2021,71,"Precious metals, gemstones and jewellery",82403024414.481,H5,0.5471698113207547,0.0,53.0,H5,826,Reporter code identified,True
+GBR,United Kingdom,2021,91,Clocks and watches,2007474716.493,H5,1.0612244897959184,0.0,49.0,H5,826,Reporter code identified,True
+GBR,United Kingdom,2022,33,"Perfumes, cosmetics and toiletries",6736886405.257,H6,1.3793103448275863,0.0,29.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2022,42,Leather articles and travel goods,3493072114.191,H6,3.1976190447807316,2.333333373069765,20.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2022,61,Knitted apparel,13378185661.979,H6,11.627672951176482,12.0,106.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2022,62,Non-knitted apparel,10364123466.421,H6,11.192307692307692,12.0,104.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2022,64,Footwear,6205845791.092,H6,10.165904760360718,8.0,25.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2022,71,"Precious metals, gemstones and jewellery",59884572862.627,H6,0.5272727272727272,0.0,55.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2022,91,Clocks and watches,2113377439.277,H6,1.0833333333333333,0.0,48.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2023,33,"Perfumes, cosmetics and toiletries",7596260951.764,H6,1.3793103448275863,0.0,29.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2023,42,Leather articles and travel goods,3286079581.745,H6,3.1976190447807316,2.333333373069765,20.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2023,61,Knitted apparel,11188646790.645,H6,11.627672951176482,12.0,106.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2023,62,Non-knitted apparel,9099202067.79,H6,11.192307692307692,12.0,104.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2023,64,Footwear,5381719728.989,H6,10.165904760360718,8.0,25.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2023,71,"Precious metals, gemstones and jewellery",63171009749.825,H6,0.5272727272727272,0.0,55.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2023,91,Clocks and watches,2308385925.411,H6,1.0833333333333333,0.0,48.0,H6,826,Reporter code identified,True
+GBR,United Kingdom,2024,33,"Perfumes, cosmetics and toiletries",8315821676.886,H6,,,,,,,
+GBR,United Kingdom,2024,42,Leather articles and travel goods,3212485170.632,H6,,,,,,,
+GBR,United Kingdom,2024,61,Knitted apparel,10909672103.468,H6,,,,,,,
+GBR,United Kingdom,2024,62,Non-knitted apparel,8608202329.249,H6,,,,,,,
+GBR,United Kingdom,2024,64,Footwear,5254431557.17,H6,,,,,,,
+GBR,United Kingdom,2024,71,"Precious metals, gemstones and jewellery",92043908390.314,H6,,,,,,,
+GBR,United Kingdom,2024,91,Clocks and watches,2332251044.875,H6,,,,,,,
+IDN,Indonesia,2010,33,"Perfumes, cosmetics and toiletries",641945383.0,H3,10.747126349087413,10.0,29.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2010,42,Leather articles and travel goods,132442414.0,H3,11.825,10.0,20.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2010,61,Knitted apparel,128102429.0,H3,14.500786160523036,15.0,106.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2010,62,Non-knitted apparel,160522880.0,H3,14.240412982164232,15.0,113.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2010,64,Footwear,244196800.0,H3,18.942307692307693,20.0,26.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2010,71,"Precious metals, gemstones and jewellery",143257866.0,H3,6.132075462701185,5.0,53.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2010,91,Clocks and watches,35214851.0,H3,6.568627450980392,5.0,51.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2011,33,"Perfumes, cosmetics and toiletries",752540363.0,H3,10.747126349087413,10.0,29.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2011,42,Leather articles and travel goods,169316063.0,H3,11.825,10.0,20.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2011,61,Knitted apparel,144228391.0,H3,14.500786160523036,15.0,106.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2011,62,Non-knitted apparel,187875395.0,H3,14.240412982164232,15.0,113.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2011,64,Footwear,352627843.0,H3,18.942307692307693,20.0,26.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2011,71,"Precious metals, gemstones and jewellery",153585076.0,H3,6.132075462701185,5.0,53.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2011,91,Clocks and watches,41038972.0,H3,6.568627450980392,5.0,51.0,H3,360,Reporter code identified,True
+IDN,Indonesia,2012,33,"Perfumes, cosmetics and toiletries",861737969.0,H4,10.747126349087413,10.0,29.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2012,42,Leather articles and travel goods,200774992.0,H4,11.825,10.0,20.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2012,61,Knitted apparel,165869597.0,H4,14.500786160523036,15.0,106.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2012,62,Non-knitted apparel,212769834.0,H4,14.240412982164232,15.0,113.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2012,64,Footwear,387016208.0,H4,18.942307692307693,20.0,26.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2012,71,"Precious metals, gemstones and jewellery",113107087.0,H4,6.132075462701185,5.0,53.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2012,91,Clocks and watches,46535553.0,H4,6.568627450980392,5.0,51.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2013,33,"Perfumes, cosmetics and toiletries",1101495083.0,H4,10.747126349087413,10.0,29.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2013,42,Leather articles and travel goods,221245554.0,H4,11.825,10.0,20.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2013,61,Knitted apparel,209687122.0,H4,14.500786160523036,15.0,106.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2013,62,Non-knitted apparel,266708150.0,H4,14.240412982164232,15.0,113.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2013,64,Footwear,434910128.0,H4,18.942307692307693,20.0,26.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2013,71,"Precious metals, gemstones and jewellery",95227808.0,H4,6.132075462701185,5.0,53.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2013,91,Clocks and watches,56533560.0,H4,6.568627450980392,5.0,51.0,H3,360,Reporter code identified,False
+IDN,Indonesia,2014,33,"Perfumes, cosmetics and toiletries",1027562094.0,H4,10.747126349087413,10.0,29.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2014,42,Leather articles and travel goods,175758761.0,H4,11.7625,10.0,20.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2014,61,Knitted apparel,197695664.0,H4,14.504716981132075,15.0,106.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2014,62,Non-knitted apparel,246734271.0,H4,14.299107142857142,15.0,112.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2014,64,Footwear,408497639.0,H4,19.6,20.0,25.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2014,71,"Precious metals, gemstones and jewellery",87380553.0,H4,6.132075462701185,5.0,53.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2014,91,Clocks and watches,63384901.0,H4,6.63265306122449,5.0,49.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2015,33,"Perfumes, cosmetics and toiletries",962589802.0,H4,10.948275862068966,10.0,29.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2015,42,Leather articles and travel goods,163703267.0,H4,12.8875,15.0,20.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2015,61,Knitted apparel,177906226.0,H4,24.16077043425362,25.0,106.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2015,62,Non-knitted apparel,223612681.0,H4,23.15401784011296,23.75,112.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2015,64,Footwear,418412248.0,H4,13.233333320617676,10.0,25.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2015,71,"Precious metals, gemstones and jewellery",765089409.0,H4,7.342767297096972,5.0,53.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2015,91,Clocks and watches,66475605.0,H4,7.142857142857143,5.0,49.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2016,33,"Perfumes, cosmetics and toiletries",1043250376.0,H4,13.678160831846034,10.0,29.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2016,42,Leather articles and travel goods,227875969.0,H4,16.25208330154419,15.625,20.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2016,61,Knitted apparel,171830281.0,H4,24.327830188679247,25.0,106.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2016,62,Non-knitted apparel,238703062.0,H4,23.316220215388707,23.75,112.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2016,64,Footwear,489454169.0,H4,23.26666664123535,25.0,25.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2016,71,"Precious metals, gemstones and jewellery",894544320.0,H4,6.415094330625714,5.0,53.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2016,91,Clocks and watches,69637515.0,H4,6.63265306122449,5.0,49.0,H4,360,Reporter code identified,True
+IDN,Indonesia,2017,33,"Perfumes, cosmetics and toiletries",1086794354.0,H5,13.678160831846034,10.0,29.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2017,42,Leather articles and travel goods,361012528.0,H5,16.25208330154419,15.625,20.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2017,61,Knitted apparel,260113946.0,H5,24.339622641509433,25.0,106.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2017,62,Non-knitted apparel,316507626.0,H5,23.405452813420975,23.75,112.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2017,64,Footwear,613059644.0,H5,23.26666664123535,25.0,25.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2017,71,"Precious metals, gemstones and jewellery",1138045680.0,H5,6.320754716981132,5.0,53.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2017,91,Clocks and watches,146146041.0,H5,6.581632653061225,5.0,49.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2018,33,"Perfumes, cosmetics and toiletries",1338121405.0,H5,13.678160831846034,10.0,29.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2018,42,Leather articles and travel goods,445274384.0,H5,16.25208330154419,15.625,20.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2018,61,Knitted apparel,380345204.0,H5,24.339622641509433,25.0,106.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2018,62,Non-knitted apparel,434854037.0,H5,23.405452813420975,23.75,112.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2018,64,Footwear,746460828.0,H5,23.26666664123535,25.0,25.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2018,71,"Precious metals, gemstones and jewellery",2267332084.0,H5,6.383647792744187,5.0,53.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2018,91,Clocks and watches,191872835.0,H5,6.581632653061225,5.0,49.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2019,33,"Perfumes, cosmetics and toiletries",1304590835.0,H5,13.678160831846034,10.0,29.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2019,42,Leather articles and travel goods,480861806.0,H5,16.25208330154419,15.625,20.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2019,61,Knitted apparel,422106059.0,H5,24.339622641509433,25.0,106.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2019,62,Non-knitted apparel,427616197.0,H5,23.405452813420975,23.75,112.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2019,64,Footwear,873089286.0,H5,23.26666664123535,25.0,25.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2019,71,"Precious metals, gemstones and jewellery",1918458346.0,H5,6.383647792744187,5.0,53.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2019,91,Clocks and watches,236819161.0,H5,6.581632653061225,5.0,49.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2020,33,"Perfumes, cosmetics and toiletries",1131924353.0,H5,13.678160831846034,10.0,29.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2020,42,Leather articles and travel goods,286665604.0,H5,16.25208330154419,15.625,20.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2020,61,Knitted apparel,295743117.0,H5,24.339622641509433,25.0,106.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2020,62,Non-knitted apparel,331606715.0,H5,23.405452813420975,23.75,112.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2020,64,Footwear,617269770.0,H5,23.26666664123535,25.0,25.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2020,71,"Precious metals, gemstones and jewellery",2008875767.0,H5,6.383647792744187,5.0,53.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2020,91,Clocks and watches,182637340.0,H5,6.581632653061225,5.0,49.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2021,33,"Perfumes, cosmetics and toiletries",1272061813.0,H5,13.678160831846034,10.0,29.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2021,42,Leather articles and travel goods,348210348.0,H5,16.25208330154419,15.625,20.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2021,61,Knitted apparel,325992168.0,H5,24.339622641509433,25.0,106.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2021,62,Non-knitted apparel,311598790.0,H5,23.405452813420975,23.75,112.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2021,64,Footwear,732234785.0,H5,23.26666664123535,25.0,25.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2021,71,"Precious metals, gemstones and jewellery",2845135785.0,H5,6.383647792744187,5.0,53.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2021,91,Clocks and watches,267328181.0,H5,6.581632653061225,5.0,49.0,H5,360,Reporter code identified,True
+IDN,Indonesia,2022,33,"Perfumes, cosmetics and toiletries",1337116913.0,H6,12.844827586206897,10.0,29.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2022,42,Leather articles and travel goods,508261866.0,H6,16.25208330154419,15.625,20.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2022,61,Knitted apparel,285821396.0,H6,24.375,25.0,106.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2022,62,Non-knitted apparel,300913339.0,H6,23.451350743954,23.75,104.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2022,64,Footwear,1030071262.0,H6,23.31666664123535,25.0,25.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2022,71,"Precious metals, gemstones and jewellery",3699645276.0,H6,6.159090909090909,5.0,55.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2022,91,Clocks and watches,337344629.0,H6,6.614583333333333,5.0,48.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2023,33,"Perfumes, cosmetics and toiletries",1381388825.0,H6,12.844827586206897,10.0,29.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2023,42,Leather articles and travel goods,527072897.0,H6,16.25208330154419,15.625,20.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2023,61,Knitted apparel,271705740.0,H6,24.375,25.0,106.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2023,62,Non-knitted apparel,268149314.0,H6,23.451350743954,23.75,104.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2023,64,Footwear,968922719.0,H6,23.31666664123535,25.0,25.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2023,71,"Precious metals, gemstones and jewellery",2795828392.0,H6,6.159090909090909,5.0,55.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2023,91,Clocks and watches,329911825.0,H6,6.614583333333333,5.0,48.0,H6,360,Reporter code identified,True
+IDN,Indonesia,2024,33,"Perfumes, cosmetics and toiletries",1566031911.0,H6,,,,,,,
+IDN,Indonesia,2024,42,Leather articles and travel goods,475425858.0,H6,,,,,,,
+IDN,Indonesia,2024,61,Knitted apparel,275907434.0,H6,,,,,,,
+IDN,Indonesia,2024,62,Non-knitted apparel,268970584.0,H6,,,,,,,
+IDN,Indonesia,2024,64,Footwear,1089658014.0,H6,,,,,,,
+IDN,Indonesia,2024,71,"Precious metals, gemstones and jewellery",4783507470.0,H6,,,,,,,
+IDN,Indonesia,2024,91,Clocks and watches,406495207.0,H6,,,,,,,
+IND,India,2010,33,"Perfumes, cosmetics and toiletries",390177684.0,H3,12.758620689655173,10.0,29.0,H3,356,Reporter code identified,True
+IND,India,2010,42,Leather articles and travel goods,133900826.0,H3,10.0,10.0,20.0,H3,356,Reporter code identified,True
+IND,India,2010,61,Knitted apparel,74618757.0,H3,6.60377358490566,10.0,106.0,H3,356,Reporter code identified,True
+IND,India,2010,62,Non-knitted apparel,101355665.0,H3,3.510324482369212,0.0,113.0,H3,356,Reporter code identified,True
+IND,India,2010,64,Footwear,255853414.0,H3,10.0,10.0,26.0,H3,356,Reporter code identified,True
+IND,India,2010,71,"Precious metals, gemstones and jewellery",68629981676.0,H3,8.683962264150944,10.0,53.0,H3,356,Reporter code identified,True
+IND,India,2010,91,Clocks and watches,200819235.0,H3,9.166666666666666,10.0,51.0,H3,356,Reporter code identified,True
+IND,India,2011,33,"Perfumes, cosmetics and toiletries",487660089.0,H3,12.758620689655173,10.0,29.0,H4,356,Reporter code identified,False
+IND,India,2011,42,Leather articles and travel goods,215126224.0,H3,9.5,10.0,20.0,H4,356,Reporter code identified,False
+IND,India,2011,61,Knitted apparel,119369918.0,H3,6.60377358490566,10.0,106.0,H4,356,Reporter code identified,False
+IND,India,2011,62,Non-knitted apparel,166449063.0,H3,3.392857142857143,0.0,112.0,H4,356,Reporter code identified,False
+IND,India,2011,64,Footwear,315009810.0,H3,10.0,10.0,25.0,H4,356,Reporter code identified,False
+IND,India,2011,71,"Precious metals, gemstones and jewellery",93596865706.0,H3,6.981132075471698,10.0,53.0,H4,356,Reporter code identified,False
+IND,India,2011,91,Clocks and watches,262510315.0,H3,10.0,10.0,49.0,H4,356,Reporter code identified,False
+IND,India,2012,33,"Perfumes, cosmetics and toiletries",560667430.0,H3,12.758620689655173,10.0,29.0,H4,356,Reporter code identified,False
+IND,India,2012,42,Leather articles and travel goods,247186958.0,H3,9.5,10.0,20.0,H4,356,Reporter code identified,False
+IND,India,2012,61,Knitted apparel,115446768.0,H3,6.60377358490566,10.0,106.0,H4,356,Reporter code identified,False
+IND,India,2012,62,Non-knitted apparel,197049058.0,H3,3.392857142857143,0.0,112.0,H4,356,Reporter code identified,False
+IND,India,2012,64,Footwear,358840032.0,H3,10.0,10.0,25.0,H4,356,Reporter code identified,False
+IND,India,2012,71,"Precious metals, gemstones and jewellery",81575919327.0,H3,9.716981132075471,10.0,53.0,H4,356,Reporter code identified,False
+IND,India,2012,91,Clocks and watches,289637311.0,H3,10.0,10.0,49.0,H4,356,Reporter code identified,False
+IND,India,2013,33,"Perfumes, cosmetics and toiletries",580329494.0,H4,12.758620689655173,10.0,29.0,H4,356,Reporter code identified,True
+IND,India,2013,42,Leather articles and travel goods,276750876.0,H4,9.5,10.0,20.0,H4,356,Reporter code identified,True
+IND,India,2013,61,Knitted apparel,158697568.0,H4,6.60377358490566,10.0,106.0,H4,356,Reporter code identified,True
+IND,India,2013,62,Non-knitted apparel,257997493.0,H4,3.392857142857143,0.0,112.0,H4,356,Reporter code identified,True
+IND,India,2013,64,Footwear,408439050.0,H4,10.0,10.0,25.0,H4,356,Reporter code identified,True
+IND,India,2013,71,"Precious metals, gemstones and jewellery",67499912255.0,H4,9.566037735849056,10.0,53.0,H4,356,Reporter code identified,True
+IND,India,2013,91,Clocks and watches,309744499.0,H4,10.0,10.0,49.0,H4,356,Reporter code identified,True
+IND,India,2014,33,"Perfumes, cosmetics and toiletries",633283825.0,H4,12.758620689655173,10.0,29.0,H4,356,Reporter code identified,True
+IND,India,2014,42,Leather articles and travel goods,302954600.0,H4,9.5,10.0,20.0,H4,356,Reporter code identified,True
+IND,India,2014,61,Knitted apparel,202962582.0,H4,6.60377358490566,10.0,106.0,H4,356,Reporter code identified,True
+IND,India,2014,62,Non-knitted apparel,295491704.0,H4,3.392857142857143,0.0,112.0,H4,356,Reporter code identified,True
+IND,India,2014,64,Footwear,432050369.0,H4,10.0,10.0,25.0,H4,356,Reporter code identified,True
+IND,India,2014,71,"Precious metals, gemstones and jewellery",59844363277.0,H4,10.283018867924529,10.0,53.0,H4,356,Reporter code identified,True
+IND,India,2014,91,Clocks and watches,310635225.0,H4,10.0,10.0,49.0,H4,356,Reporter code identified,True
+IND,India,2015,33,"Perfumes, cosmetics and toiletries",616787019.0,H4,12.758620689655173,10.0,29.0,H4,356,Reporter code identified,True
+IND,India,2015,42,Leather articles and travel goods,322800833.0,H4,9.5,10.0,20.0,H4,356,Reporter code identified,True
+IND,India,2015,61,Knitted apparel,246712649.0,H4,6.60377358490566,10.0,106.0,H4,356,Reporter code identified,True
+IND,India,2015,62,Non-knitted apparel,314532102.0,H4,3.392857142857143,0.0,112.0,H4,356,Reporter code identified,True
+IND,India,2015,64,Footwear,477379587.0,H4,10.0,10.0,25.0,H4,356,Reporter code identified,True
+IND,India,2015,71,"Precious metals, gemstones and jewellery",59632899766.0,H4,10.283018867924529,10.0,53.0,H4,356,Reporter code identified,True
+IND,India,2015,91,Clocks and watches,304630636.0,H4,10.0,10.0,49.0,H4,356,Reporter code identified,True
+IND,India,2016,33,"Perfumes, cosmetics and toiletries",676335876.0,H4,12.758620689655173,10.0,29.0,H4,356,Reporter code identified,True
+IND,India,2016,42,Leather articles and travel goods,317112699.0,H4,10.0,10.0,20.0,H4,356,Reporter code identified,True
+IND,India,2016,61,Knitted apparel,262441025.0,H4,6.60377358490566,10.0,106.0,H4,356,Reporter code identified,True
+IND,India,2016,62,Non-knitted apparel,338623478.0,H4,3.482142857142857,0.0,112.0,H4,356,Reporter code identified,True
+IND,India,2016,64,Footwear,530229316.0,H4,10.0,10.0,25.0,H4,356,Reporter code identified,True
+IND,India,2016,71,"Precious metals, gemstones and jewellery",48129744051.0,H4,10.283018867924529,10.0,53.0,H4,356,Reporter code identified,True
+IND,India,2016,91,Clocks and watches,265744949.0,H4,9.03061224489796,10.0,49.0,H4,356,Reporter code identified,True
+IND,India,2017,33,"Perfumes, cosmetics and toiletries",799066872.836,H5,12.758620689655173,10.0,29.0,H5,356,Reporter code identified,True
+IND,India,2017,42,Leather articles and travel goods,388553826.233,H5,11.0,10.0,20.0,H5,356,Reporter code identified,True
+IND,India,2017,61,Knitted apparel,315902184.336,H5,6.60377358490566,10.0,106.0,H5,356,Reporter code identified,True
+IND,India,2017,62,Non-knitted apparel,372516455.379,H5,3.482142857142857,0.0,112.0,H5,356,Reporter code identified,True
+IND,India,2017,64,Footwear,629204283.365,H5,10.0,10.0,25.0,H5,356,Reporter code identified,True
+IND,India,2017,71,"Precious metals, gemstones and jewellery",74307377422.844,H5,10.849056603773585,10.0,53.0,H5,356,Reporter code identified,True
+IND,India,2017,91,Clocks and watches,308214476.8,H5,9.03061224489796,10.0,49.0,H5,356,Reporter code identified,True
+IND,India,2018,33,"Perfumes, cosmetics and toiletries",1045521073.615,H5,19.310344827586206,20.0,29.0,H5,356,Reporter code identified,True
+IND,India,2018,42,Leather articles and travel goods,499770580.729,H5,11.0,10.0,20.0,H5,356,Reporter code identified,True
+IND,India,2018,61,Knitted apparel,451087143.346,H5,10.0,10.0,106.0,H5,356,Reporter code identified,True
+IND,India,2018,62,Non-knitted apparel,612999963.922,H5,10.0,10.0,112.0,H5,356,Reporter code identified,True
+IND,India,2018,64,Footwear,743100171.826,H5,19.4,20.0,25.0,H5,356,Reporter code identified,True
+IND,India,2018,71,"Precious metals, gemstones and jewellery",64864466447.602,H5,11.132075471698114,10.0,53.0,H5,356,Reporter code identified,True
+IND,India,2018,91,Clocks and watches,377406002.881,H5,9.03061224489796,10.0,49.0,H5,356,Reporter code identified,True
+IND,India,2019,33,"Perfumes, cosmetics and toiletries",1388447938.974,H5,19.310344827586206,20.0,29.0,H5,356,Reporter code identified,True
+IND,India,2019,42,Leather articles and travel goods,484334761.742,H5,13.0,15.0,20.0,H5,356,Reporter code identified,True
+IND,India,2019,61,Knitted apparel,509623196.155,H5,19.787735840059675,20.0,106.0,H5,356,Reporter code identified,True
+IND,India,2019,62,Non-knitted apparel,665329816.127,H5,19.922889607293264,20.0,112.0,H5,356,Reporter code identified,True
+IND,India,2019,64,Footwear,765239849.691,H5,23.8,25.0,25.0,H5,356,Reporter code identified,True
+IND,India,2019,71,"Precious metals, gemstones and jewellery",58908091065.799,H5,12.735849056603774,12.5,53.0,H5,356,Reporter code identified,True
+IND,India,2019,91,Clocks and watches,373994673.445,H5,13.316326530612244,10.0,49.0,H5,356,Reporter code identified,True
+IND,India,2020,33,"Perfumes, cosmetics and toiletries",661784046.264,H5,19.310344827586206,20.0,29.0,H5,356,Reporter code identified,True
+IND,India,2020,42,Leather articles and travel goods,205227173.284,H5,13.0,15.0,20.0,H5,356,Reporter code identified,True
+IND,India,2020,61,Knitted apparel,376423179.614,H5,12.995283009870997,20.0,106.0,H5,356,Reporter code identified,True
+IND,India,2020,62,Non-knitted apparel,512847735.002,H5,6.964285714285714,0.0,112.0,H5,356,Reporter code identified,True
+IND,India,2020,64,Footwear,442553717.781,H5,23.8,25.0,25.0,H5,356,Reporter code identified,True
+IND,India,2020,71,"Precious metals, gemstones and jewellery",41049740675.241,H5,12.358490566037736,12.5,53.0,H5,356,Reporter code identified,True
+IND,India,2020,91,Clocks and watches,216787504.898,H5,13.316326530612244,10.0,49.0,H5,356,Reporter code identified,True
+IND,India,2021,33,"Perfumes, cosmetics and toiletries",909340734.304,H5,19.310344827586206,20.0,29.0,H5,356,Reporter code identified,True
+IND,India,2021,42,Leather articles and travel goods,316567440.077,H5,13.0,15.0,20.0,H5,356,Reporter code identified,True
+IND,India,2021,61,Knitted apparel,556908250.517,H5,12.995283009870997,20.0,106.0,H5,356,Reporter code identified,True
+IND,India,2021,62,Non-knitted apparel,601398468.853,H5,6.964285714285714,0.0,112.0,H5,356,Reporter code identified,True
+IND,India,2021,64,Footwear,600355353.757,H5,33.2,35.0,25.0,H5,356,Reporter code identified,True
+IND,India,2021,71,"Precious metals, gemstones and jewellery",88346259275.377,H5,11.79245283018868,10.0,53.0,H5,356,Reporter code identified,True
+IND,India,2021,91,Clocks and watches,376235715.503,H5,13.418367346938776,10.0,49.0,H5,356,Reporter code identified,True
+IND,India,2022,33,"Perfumes, cosmetics and toiletries",1366096435.983,H6,19.310344827586206,20.0,29.0,H6,356,Reporter code identified,True
+IND,India,2022,42,Leather articles and travel goods,470238243.137,H6,13.0,15.0,20.0,H6,356,Reporter code identified,True
+IND,India,2022,61,Knitted apparel,810486338.982,H6,14.56761005689513,20.0,106.0,H6,356,Reporter code identified,True
+IND,India,2022,62,Non-knitted apparel,915083534.309,H6,11.153846153846153,20.0,104.0,H6,356,Reporter code identified,True
+IND,India,2022,64,Footwear,908410524.152,H6,33.2,35.0,25.0,H6,356,Reporter code identified,True
+IND,India,2022,71,"Precious metals, gemstones and jewellery",78172888292.316,H6,10.545454545454545,10.0,55.0,H6,356,Reporter code identified,True
+IND,India,2022,91,Clocks and watches,468334051.615,H6,13.489583333333334,10.0,48.0,H6,356,Reporter code identified,True
+IND,India,2023,33,"Perfumes, cosmetics and toiletries",2166477233.854,H6,19.310344827586206,20.0,29.0,H6,356,Reporter code identified,True
+IND,India,2023,42,Leather articles and travel goods,508445185.476,H6,13.0,15.0,20.0,H6,356,Reporter code identified,True
+IND,India,2023,61,Knitted apparel,672578006.092,H6,14.56761005689513,20.0,106.0,H6,356,Reporter code identified,True
+IND,India,2023,62,Non-knitted apparel,892460118.779,H6,11.153846153846153,20.0,104.0,H6,356,Reporter code identified,True
+IND,India,2023,64,Footwear,862055495.239,H6,33.2,35.0,25.0,H6,356,Reporter code identified,True
+IND,India,2023,71,"Precious metals, gemstones and jewellery",72656576999.601,H6,10.545454545454545,10.0,55.0,H6,356,Reporter code identified,True
+IND,India,2023,91,Clocks and watches,558046839.014,H6,13.489583333333334,10.0,48.0,H6,356,Reporter code identified,True
+IND,India,2024,33,"Perfumes, cosmetics and toiletries",1369868776.854,H6,,,,,,,
+IND,India,2024,42,Leather articles and travel goods,481193755.783,H6,,,,,,,
+IND,India,2024,61,Knitted apparel,675751248.994,H6,,,,,,,
+IND,India,2024,62,Non-knitted apparel,853323485.786,H6,,,,,,,
+IND,India,2024,64,Footwear,608566146.68,H6,,,,,,,
+IND,India,2024,71,"Precious metals, gemstones and jewellery",89440640277.261,H6,,,,,,,
+IND,India,2024,91,Clocks and watches,626735820.201,H6,,,,,,,
+ITA,Italy,2010,33,"Perfumes, cosmetics and toiletries",2934465944.0,H3,2.6304597566867707,1.45000004768372,29.0,H3,380,Reporter code identified,True
+ITA,Italy,2010,42,Leather articles and travel goods,2754961064.0,H3,4.366666853427887,3.8500000238418597,20.0,H3,380,Reporter code identified,True
+ITA,Italy,2010,61,Knitted apparel,7760017528.0,H3,11.683930837883139,12.0,106.0,H3,380,Reporter code identified,True
+ITA,Italy,2010,62,Non-knitted apparel,7749120930.0,H3,11.31238938643869,12.0,113.0,H3,380,Reporter code identified,True
+ITA,Italy,2010,64,Footwear,5886956486.0,H3,10.745304300234872,8.0,26.0,H3,380,Reporter code identified,True
+ITA,Italy,2010,71,"Precious metals, gemstones and jewellery",9330392482.0,H3,0.5974842759798159,0.0,53.0,H3,380,Reporter code identified,True
+ITA,Italy,2010,91,Clocks and watches,1372061820.0,H3,2.6686274187237626,2.70000004768372,51.0,H3,380,Reporter code identified,True
+ITA,Italy,2011,33,"Perfumes, cosmetics and toiletries",3216673694.0,H3,2.6304597566867707,1.45000004768372,29.0,H3,380,Reporter code identified,True
+ITA,Italy,2011,42,Leather articles and travel goods,3238351371.0,H3,4.38333352804184,3.8500000238418597,20.0,H3,380,Reporter code identified,True
+ITA,Italy,2011,61,Knitted apparel,8854476991.0,H3,11.683930837883139,12.0,106.0,H3,380,Reporter code identified,True
+ITA,Italy,2011,62,Non-knitted apparel,8740964459.0,H3,11.31238938643869,12.0,113.0,H3,380,Reporter code identified,True
+ITA,Italy,2011,64,Footwear,6755182510.0,H3,10.745304300234872,8.0,26.0,H3,380,Reporter code identified,True
+ITA,Italy,2011,71,"Precious metals, gemstones and jewellery",12449218721.0,H3,0.589622641509434,0.0,53.0,H3,380,Reporter code identified,True
+ITA,Italy,2011,91,Clocks and watches,1643116154.0,H3,2.6686274187237626,2.70000004768372,51.0,H3,380,Reporter code identified,True
+ITA,Italy,2012,33,"Perfumes, cosmetics and toiletries",2930617444.0,H4,2.6304597566867707,1.45000004768372,29.0,H4,380,Reporter code identified,True
+ITA,Italy,2012,42,Leather articles and travel goods,3014998934.0,H4,4.383333384990692,3.8500000238418597,20.0,H4,380,Reporter code identified,True
+ITA,Italy,2012,61,Knitted apparel,7567568328.0,H4,11.68393080189543,12.0,106.0,H4,380,Reporter code identified,True
+ITA,Italy,2012,62,Non-knitted apparel,7411048237.0,H4,11.306250005960464,12.0,112.0,H4,380,Reporter code identified,True
+ITA,Italy,2012,64,Footwear,5835288891.0,H4,11.055116472244267,8.0,25.0,H4,380,Reporter code identified,True
+ITA,Italy,2012,71,"Precious metals, gemstones and jewellery",12886835705.0,H4,0.589622641509434,0.0,53.0,H4,380,Reporter code identified,True
+ITA,Italy,2012,91,Clocks and watches,1661675856.0,H4,2.626530581591082,2.70000004768372,49.0,H4,380,Reporter code identified,True
+ITA,Italy,2013,33,"Perfumes, cosmetics and toiletries",3089121777.0,H4,2.6304597566867707,1.45000004768372,29.0,H4,380,Reporter code identified,True
+ITA,Italy,2013,42,Leather articles and travel goods,3074442465.0,H4,4.366666853427887,3.8500000238418597,20.0,H4,380,Reporter code identified,True
+ITA,Italy,2013,61,Knitted apparel,7601487302.0,H4,11.683930837883139,12.0,106.0,H4,380,Reporter code identified,True
+ITA,Italy,2013,62,Non-knitted apparel,7314644788.0,H4,11.306250005960464,12.0,112.0,H4,380,Reporter code identified,True
+ITA,Italy,2013,64,Footwear,6086276956.0,H4,11.056888875961308,8.0,25.0,H4,380,Reporter code identified,True
+ITA,Italy,2013,71,"Precious metals, gemstones and jewellery",10584177556.0,H4,0.589622641509434,0.0,53.0,H4,380,Reporter code identified,True
+ITA,Italy,2013,91,Clocks and watches,1744909226.0,H4,2.626530581591082,2.70000004768372,49.0,H4,380,Reporter code identified,True
+ITA,Italy,2014,33,"Perfumes, cosmetics and toiletries",3111509335.0,H4,2.5181034392323993,1.45000004768372,29.0,H4,380,Reporter code identified,True
+ITA,Italy,2014,42,Leather articles and travel goods,3369046340.0,H4,4.38333352804184,3.8500000238418597,20.0,H4,380,Reporter code identified,True
+ITA,Italy,2014,61,Knitted apparel,8260366946.0,H4,11.677641526708063,12.0,106.0,H4,380,Reporter code identified,True
+ITA,Italy,2014,62,Non-knitted apparel,7983542953.0,H4,11.306250005960464,12.0,112.0,H4,380,Reporter code identified,True
+ITA,Italy,2014,64,Footwear,6569653412.0,H4,11.056888875961308,8.0,25.0,H4,380,Reporter code identified,True
+ITA,Italy,2014,71,"Precious metals, gemstones and jewellery",10392032779.0,H4,0.589622641509434,0.0,53.0,H4,380,Reporter code identified,True
+ITA,Italy,2014,91,Clocks and watches,1911030911.0,H4,2.419387722501951,2.70000004768372,49.0,H4,380,Reporter code identified,True
+ITA,Italy,2015,33,"Perfumes, cosmetics and toiletries",2812938931.5,H4,2.5181034392323993,1.45000004768372,29.0,H4,380,Reporter code identified,True
+ITA,Italy,2015,42,Leather articles and travel goods,3223402690.375,H4,4.38333352804184,3.8500000238418597,20.0,H4,380,Reporter code identified,True
+ITA,Italy,2015,61,Knitted apparel,7390736538.445,H4,11.677641526708063,12.0,106.0,H4,380,Reporter code identified,True
+ITA,Italy,2015,62,Non-knitted apparel,7155430687.905,H4,11.306250005960464,12.0,112.0,H4,380,Reporter code identified,True
+ITA,Italy,2015,64,Footwear,5951419313.991,H4,11.056888875961308,8.0,25.0,H4,380,Reporter code identified,True
+ITA,Italy,2015,71,"Precious metals, gemstones and jewellery",9606076543.239,H4,0.589622641509434,0.0,53.0,H4,380,Reporter code identified,True
+ITA,Italy,2015,91,Clocks and watches,1954510349.245,H4,2.4193877127705807,2.70000004768372,49.0,H4,380,Reporter code identified,True
+ITA,Italy,2016,33,"Perfumes, cosmetics and toiletries",3027040693.092,H4,2.5181034392323993,1.45000004768372,29.0,H4,380,Reporter code identified,True
+ITA,Italy,2016,42,Leather articles and travel goods,3212177946.022,H4,4.38333352804184,3.8500000238418597,20.0,H4,380,Reporter code identified,True
+ITA,Italy,2016,61,Knitted apparel,7561884113.729,H4,11.677641526708063,12.0,106.0,H4,380,Reporter code identified,True
+ITA,Italy,2016,62,Non-knitted apparel,7118934734.148,H4,11.306250005960464,12.0,112.0,H4,380,Reporter code identified,True
+ITA,Italy,2016,64,Footwear,6134392017.346,H4,11.056888875961308,8.0,25.0,H4,380,Reporter code identified,True
+ITA,Italy,2016,71,"Precious metals, gemstones and jewellery",9587054466.489,H4,0.589622641509434,0.0,53.0,H4,380,Reporter code identified,True
+ITA,Italy,2016,91,Clocks and watches,1731338377.471,H4,2.4193877127705807,2.70000004768372,49.0,H4,380,Reporter code identified,True
+ITA,Italy,2017,33,"Perfumes, cosmetics and toiletries",3152077270.265,H5,2.5181034392323993,1.45000004768372,29.0,H5,380,Reporter code identified,True
+ITA,Italy,2017,42,Leather articles and travel goods,3515982010.656,H5,4.38333352804184,3.8500000238418597,20.0,H5,380,Reporter code identified,True
+ITA,Italy,2017,61,Knitted apparel,8028871121.305,H5,11.677641526708063,12.0,106.0,H5,380,Reporter code identified,True
+ITA,Italy,2017,62,Non-knitted apparel,7188246931.999,H5,11.306250005960464,12.0,112.0,H5,380,Reporter code identified,True
+ITA,Italy,2017,64,Footwear,6362105423.695,H5,11.054888830184941,8.0,25.0,H5,380,Reporter code identified,True
+ITA,Italy,2017,71,"Precious metals, gemstones and jewellery",10179774960.906,H5,0.589622641509434,0.0,53.0,H5,380,Reporter code identified,True
+ITA,Italy,2017,91,Clocks and watches,1745340250.621,H5,2.4193877127705807,2.70000004768372,49.0,H5,380,Reporter code identified,True
+ITA,Italy,2018,33,"Perfumes, cosmetics and toiletries",3248137957.81,H5,2.6304597566867707,1.45000004768372,29.0,H5,380,Reporter code identified,True
+ITA,Italy,2018,42,Leather articles and travel goods,4107119282.149,H5,4.383333384990692,3.8500000238418597,20.0,H5,380,Reporter code identified,True
+ITA,Italy,2018,61,Knitted apparel,8586451375.579,H5,11.677641490720353,12.0,106.0,H5,380,Reporter code identified,True
+ITA,Italy,2018,62,Non-knitted apparel,8234861765.943,H5,11.306250005960464,12.0,112.0,H5,380,Reporter code identified,True
+ITA,Italy,2018,64,Footwear,7190143622.013,H5,11.054888830184941,8.0,25.0,H5,380,Reporter code identified,True
+ITA,Italy,2018,71,"Precious metals, gemstones and jewellery",11249179906.204,H5,0.589622641509434,0.0,53.0,H5,380,Reporter code identified,True
+ITA,Italy,2018,91,Clocks and watches,1618635671.132,H5,2.626530571859712,2.70000004768372,49.0,H5,380,Reporter code identified,True
+ITA,Italy,2019,33,"Perfumes, cosmetics and toiletries",3253905669.697,H5,2.6304597566867707,1.45000004768372,29.0,H5,380,Reporter code identified,True
+ITA,Italy,2019,42,Leather articles and travel goods,3964619802.153,H5,4.383333384990692,3.8500000238418597,20.0,H5,380,Reporter code identified,True
+ITA,Italy,2019,61,Knitted apparel,8143637531.549,H5,11.677641490720353,12.0,106.0,H5,380,Reporter code identified,True
+ITA,Italy,2019,62,Non-knitted apparel,8265314161.495,H5,11.306250005960464,12.0,112.0,H5,380,Reporter code identified,True
+ITA,Italy,2019,64,Footwear,6874967906.739,H5,11.054888830184941,8.0,25.0,H5,380,Reporter code identified,True
+ITA,Italy,2019,71,"Precious metals, gemstones and jewellery",12657804532.261,H5,0.589622641509434,0.0,53.0,H5,380,Reporter code identified,True
+ITA,Italy,2019,91,Clocks and watches,1288742179.276,H5,2.626530571859712,2.70000004768372,49.0,H5,380,Reporter code identified,True
+ITA,Italy,2020,33,"Perfumes, cosmetics and toiletries",2969730965.918,H5,2.5181034392323993,1.45000004768372,29.0,H5,380,Reporter code identified,True
+ITA,Italy,2020,42,Leather articles and travel goods,3213824185.969,H5,4.383333384990692,3.8500000238418597,20.0,H5,380,Reporter code identified,True
+ITA,Italy,2020,61,Knitted apparel,6906847873.42,H5,11.677641490720353,12.0,106.0,H5,380,Reporter code identified,True
+ITA,Italy,2020,62,Non-knitted apparel,7504373776.029,H5,11.306250005960464,12.0,112.0,H5,380,Reporter code identified,True
+ITA,Italy,2020,64,Footwear,5914351821.872,H5,11.059150743484501,8.0,25.0,H5,380,Reporter code identified,True
+ITA,Italy,2020,71,"Precious metals, gemstones and jewellery",17373314293.837,H5,0.589622641509434,0.0,53.0,H5,380,Reporter code identified,True
+ITA,Italy,2020,91,Clocks and watches,1169593711.535,H5,2.4193877127705807,2.70000004768372,49.0,H5,380,Reporter code identified,True
+ITA,Italy,2021,33,"Perfumes, cosmetics and toiletries",3494377884.965,H5,2.5181034392323993,1.45000004768372,29.0,H5,380,Reporter code identified,True
+ITA,Italy,2021,42,Leather articles and travel goods,3695523091.261,H5,4.383333384990692,3.8500000238418597,20.0,H5,380,Reporter code identified,True
+ITA,Italy,2021,61,Knitted apparel,8556079517.026,H5,11.677641490720353,12.0,106.0,H5,380,Reporter code identified,True
+ITA,Italy,2021,62,Non-knitted apparel,7734166682.874,H5,11.306250005960464,12.0,112.0,H5,380,Reporter code identified,True
+ITA,Italy,2021,64,Footwear,7139623811.617,H5,11.059150743484501,8.0,25.0,H5,380,Reporter code identified,True
+ITA,Italy,2021,71,"Precious metals, gemstones and jewellery",19030497705.237,H5,0.589622641509434,0.0,53.0,H5,380,Reporter code identified,True
+ITA,Italy,2021,91,Clocks and watches,1515359118.394,H5,2.4193877127705807,2.70000004768372,49.0,H5,380,Reporter code identified,True
+ITA,Italy,2022,33,"Perfumes, cosmetics and toiletries",3861851049.415,H6,2.3893678147217323,1.45000004768372,29.0,H6,380,Reporter code identified,True
+ITA,Italy,2022,42,Leather articles and travel goods,4390801696.923,H6,4.589999997615815,3.8500000238418597,20.0,H6,380,Reporter code identified,True
+ITA,Italy,2022,61,Knitted apparel,10293116472.729,H6,11.6737421233699,12.0,106.0,H6,380,Reporter code identified,True
+ITA,Italy,2022,62,Non-knitted apparel,9306279509.513,H6,11.252884621803577,12.0,104.0,H6,380,Reporter code identified,True
+ITA,Italy,2022,64,Footwear,8799136259.695,H6,11.051010046005253,8.0,25.0,H6,380,Reporter code identified,True
+ITA,Italy,2022,71,"Precious metals, gemstones and jewellery",18044317009.453,H6,0.5681818181818182,0.0,55.0,H6,380,Reporter code identified,True
+ITA,Italy,2022,91,Clocks and watches,1634695375.775,H6,2.5395832856496194,3.20000004768372,48.0,H6,380,Reporter code identified,True
+ITA,Italy,2023,33,"Perfumes, cosmetics and toiletries",4384742986.947,H6,2.3893678147217323,1.45000004768372,29.0,H6,380,Reporter code identified,True
+ITA,Italy,2023,42,Leather articles and travel goods,4555082944.264,H6,4.589999997615815,3.8500000238418597,20.0,H6,380,Reporter code identified,True
+ITA,Italy,2023,61,Knitted apparel,10574055629.478,H6,11.6737421233699,12.0,106.0,H6,380,Reporter code identified,True
+ITA,Italy,2023,62,Non-knitted apparel,10016675495.025,H6,11.252884621803577,12.0,104.0,H6,380,Reporter code identified,True
+ITA,Italy,2023,64,Footwear,10149005033.739,H6,11.051010046005253,8.0,25.0,H6,380,Reporter code identified,True
+ITA,Italy,2023,71,"Precious metals, gemstones and jewellery",17181974428.921,H6,0.5681818181818182,0.0,55.0,H6,380,Reporter code identified,True
+ITA,Italy,2023,91,Clocks and watches,1846813357.61,H6,2.5395832856496194,3.20000004768372,48.0,H6,380,Reporter code identified,True
+ITA,Italy,2024,33,"Perfumes, cosmetics and toiletries",5004837709.281,H6,,,,,,,
+ITA,Italy,2024,42,Leather articles and travel goods,4468736602.739,H6,,,,,,,
+ITA,Italy,2024,61,Knitted apparel,10649776892.493,H6,,,,,,,
+ITA,Italy,2024,62,Non-knitted apparel,10090698177.949,H6,,,,,,,
+ITA,Italy,2024,64,Footwear,8731352651.068,H6,,,,,,,
+ITA,Italy,2024,71,"Precious metals, gemstones and jewellery",20080742073.534,H6,,,,,,,
+ITA,Italy,2024,91,Clocks and watches,1900882106.722,H6,,,,,,,
+JPN,Japan,2010,33,"Perfumes, cosmetics and toiletries",2840769963.0,H3,1.3612479752507705,0.0,29.0,H3,392,Reporter code identified,True
+JPN,Japan,2010,42,Leather articles and travel goods,5146090785.0,H3,9.77916668653488,11.2166666984558,20.0,H3,392,Reporter code identified,True
+JPN,Japan,2010,61,Knitted apparel,12644529049.0,H3,9.067524590582225,8.96666669845581,106.0,H3,392,Reporter code identified,True
+JPN,Japan,2010,62,Non-knitted apparel,12624650102.0,H3,9.399675512735815,9.55000019073486,113.0,H3,392,Reporter code identified,True
+JPN,Japan,2010,64,Footwear,4787251973.0,H3,17.270518596355735,17.533333778381348,26.0,H3,392,Reporter code identified,True
+JPN,Japan,2010,71,"Precious metals, gemstones and jewellery",11552672518.0,H3,0.974842759798158,0.0,53.0,H3,392,Reporter code identified,True
+JPN,Japan,2010,91,Clocks and watches,2143995750.0,H3,0.17647058823529413,0.0,51.0,H3,392,Reporter code identified,True
+JPN,Japan,2011,33,"Perfumes, cosmetics and toiletries",3071737615.0,H3,1.3612479752507705,0.0,29.0,H3,392,Reporter code identified,True
+JPN,Japan,2011,42,Leather articles and travel goods,5711095762.0,H3,9.77916668653488,11.2166666984558,20.0,H3,392,Reporter code identified,True
+JPN,Japan,2011,61,Knitted apparel,15223585930.0,H3,9.128452265037689,8.96666669845581,106.0,H3,392,Reporter code identified,True
+JPN,Japan,2011,62,Non-knitted apparel,15887353389.0,H3,9.112433627643407,9.55000019073486,113.0,H3,392,Reporter code identified,True
+JPN,Japan,2011,64,Footwear,5426827518.0,H3,17.139399931981014,17.533333778381348,26.0,H3,392,Reporter code identified,True
+JPN,Japan,2011,71,"Precious metals, gemstones and jewellery",13958348765.0,H3,0.974842759798158,0.0,53.0,H3,392,Reporter code identified,True
+JPN,Japan,2011,91,Clocks and watches,2616922979.0,H3,0.17647058823529413,0.0,51.0,H3,392,Reporter code identified,True
+JPN,Japan,2012,33,"Perfumes, cosmetics and toiletries",3441424727.0,H4,1.3612479752507705,0.0,29.0,H4,392,Reporter code identified,True
+JPN,Japan,2012,42,Leather articles and travel goods,6303501207.0,H4,9.77916668653488,11.2166666984558,20.0,H4,392,Reporter code identified,True
+JPN,Japan,2012,61,Knitted apparel,15635886220.0,H4,9.006596916126762,8.40000009536743,106.0,H4,392,Reporter code identified,True
+JPN,Japan,2012,62,Non-knitted apparel,16411345373.0,H4,9.095461308956136,9.55000019073486,112.0,H4,392,Reporter code identified,True
+JPN,Japan,2012,64,Footwear,5904298289.0,H4,17.371739349365242,17.5666675567627,25.0,H4,392,Reporter code identified,True
+JPN,Japan,2012,71,"Precious metals, gemstones and jewellery",11678230829.0,H4,0.974842759798158,0.0,53.0,H4,392,Reporter code identified,True
+JPN,Japan,2012,91,Clocks and watches,3050428567.0,H4,0.1836734693877551,0.0,49.0,H4,392,Reporter code identified,True
+JPN,Japan,2013,33,"Perfumes, cosmetics and toiletries",3156679907.0,H4,1.3612479752507705,0.0,29.0,H4,392,Reporter code identified,True
+JPN,Japan,2013,42,Leather articles and travel goods,5859503747.0,H4,9.77916668653488,11.2166666984558,20.0,H4,392,Reporter code identified,True
+JPN,Japan,2013,61,Knitted apparel,15683592964.0,H4,9.00219440460206,8.40000009536743,106.0,H4,392,Reporter code identified,True
+JPN,Japan,2013,62,Non-knitted apparel,16099773170.0,H4,9.095059522560655,9.55000019073486,112.0,H4,392,Reporter code identified,True
+JPN,Japan,2013,64,Footwear,5937869565.0,H4,16.31931434631348,16.8500003814697,25.0,H4,392,Reporter code identified,True
+JPN,Japan,2013,71,"Precious metals, gemstones and jewellery",11804746449.0,H4,0.974842759798158,0.0,53.0,H4,392,Reporter code identified,True
+JPN,Japan,2013,91,Clocks and watches,2936277343.0,H4,0.1836734693877551,0.0,49.0,H4,392,Reporter code identified,True
+JPN,Japan,2014,33,"Perfumes, cosmetics and toiletries",2992280208.0,H4,1.3612479752507705,0.0,29.0,H4,392,Reporter code identified,True
+JPN,Japan,2014,42,Leather articles and travel goods,5734087757.0,H4,9.77916668653488,11.2166666984558,20.0,H4,392,Reporter code identified,True
+JPN,Japan,2014,61,Knitted apparel,14576465972.0,H4,9.133562330929747,8.96666669845581,106.0,H4,392,Reporter code identified,True
+JPN,Japan,2014,62,Non-knitted apparel,14788451946.0,H4,9.106517842837732,9.55000019073486,112.0,H4,392,Reporter code identified,True
+JPN,Japan,2014,64,Footwear,5763087902.0,H4,16.548114204406737,16.8500003814697,25.0,H4,392,Reporter code identified,True
+JPN,Japan,2014,71,"Precious metals, gemstones and jewellery",10257188838.0,H4,0.974842759798158,0.0,53.0,H4,392,Reporter code identified,True
+JPN,Japan,2014,91,Clocks and watches,3229886862.0,H4,0.1836734693877551,0.0,49.0,H4,392,Reporter code identified,True
+JPN,Japan,2015,33,"Perfumes, cosmetics and toiletries",2799124323.0,H4,1.3612479752507705,0.0,29.0,H4,392,Reporter code identified,True
+JPN,Japan,2015,42,Leather articles and travel goods,5331516931.0,H4,9.77916668653488,11.2166666984558,20.0,H4,392,Reporter code identified,True
+JPN,Japan,2015,61,Knitted apparel,13317343013.0,H4,8.999639421139133,8.40000057220459,106.0,H4,392,Reporter code identified,True
+JPN,Japan,2015,62,Non-knitted apparel,13534911887.0,H4,9.084568449429094,9.55000019073486,112.0,H4,392,Reporter code identified,True
+JPN,Japan,2015,64,Footwear,5422687478.0,H4,16.431314392089845,16.8500003814697,25.0,H4,392,Reporter code identified,True
+JPN,Japan,2015,71,"Precious metals, gemstones and jewellery",9373980176.0,H4,0.974842759798158,0.0,53.0,H4,392,Reporter code identified,True
+JPN,Japan,2015,91,Clocks and watches,3299557859.0,H4,0.1836734693877551,0.0,49.0,H4,392,Reporter code identified,True
+JPN,Japan,2016,33,"Perfumes, cosmetics and toiletries",3048878594.0,H4,1.3612479752507705,0.0,29.0,H4,392,Reporter code identified,True
+JPN,Japan,2016,42,Leather articles and travel goods,5585459104.0,H4,9.77916668653488,11.2166666984558,20.0,H4,392,Reporter code identified,True
+JPN,Japan,2016,61,Knitted apparel,12914757189.0,H4,8.997791893077355,8.40000009536743,106.0,H4,392,Reporter code identified,True
+JPN,Japan,2016,62,Non-knitted apparel,13334602897.0,H4,9.089553552014477,9.55000019073486,112.0,H4,392,Reporter code identified,True
+JPN,Japan,2016,64,Footwear,5412751736.0,H4,16.19931427001953,16.8500003814697,25.0,H4,392,Reporter code identified,True
+JPN,Japan,2016,71,"Precious metals, gemstones and jewellery",9991831212.0,H4,0.974842759798158,0.0,53.0,H4,392,Reporter code identified,True
+JPN,Japan,2016,91,Clocks and watches,3161983528.0,H4,0.1836734693877551,0.0,49.0,H4,392,Reporter code identified,True
+JPN,Japan,2017,33,"Perfumes, cosmetics and toiletries",3134301128.884,H5,1.3612479752507705,0.0,29.0,H5,392,Reporter code identified,True
+JPN,Japan,2017,42,Leather articles and travel goods,5715429681.105,H5,9.77916668653488,11.2166666984558,20.0,H5,392,Reporter code identified,True
+JPN,Japan,2017,61,Knitted apparel,12807327267.593,H5,8.995040326748263,8.40000009536743,106.0,H5,392,Reporter code identified,True
+JPN,Japan,2017,62,Non-knitted apparel,13559651691.539,H5,9.089553552014477,9.55000019073486,112.0,H5,392,Reporter code identified,True
+JPN,Japan,2017,64,Footwear,5297935993.27,H5,16.19931427001953,16.8500003814697,25.0,H5,392,Reporter code identified,True
+JPN,Japan,2017,71,"Precious metals, gemstones and jewellery",11094453518.527,H5,0.974842759798158,0.0,53.0,H5,392,Reporter code identified,True
+JPN,Japan,2017,91,Clocks and watches,3094497534.91,H5,0.1836734693877551,0.0,49.0,H5,392,Reporter code identified,True
+JPN,Japan,2018,33,"Perfumes, cosmetics and toiletries",3434771946.606,H5,1.3474548685139625,0.0,29.0,H5,392,Reporter code identified,True
+JPN,Japan,2018,42,Leather articles and travel goods,6049021165.639,H5,9.77916668653488,11.2166666984558,20.0,H5,392,Reporter code identified,True
+JPN,Japan,2018,61,Knitted apparel,13772531419.42,H5,8.982261531757867,8.96666669845581,106.0,H5,392,Reporter code identified,True
+JPN,Japan,2018,62,Non-knitted apparel,14704002973.234,H5,9.05778273514338,9.55000019073486,112.0,H5,392,Reporter code identified,True
+JPN,Japan,2018,64,Footwear,5488746766.88,H5,17.096830444335943,17.5666675567627,25.0,H5,392,Reporter code identified,True
+JPN,Japan,2018,71,"Precious metals, gemstones and jewellery",12566834946.989,H5,0.974842759798158,0.0,53.0,H5,392,Reporter code identified,True
+JPN,Japan,2018,91,Clocks and watches,3188204248.724,H5,0.1836734693877551,0.0,49.0,H5,392,Reporter code identified,True
+JPN,Japan,2019,33,"Perfumes, cosmetics and toiletries",3636918679.081,H5,1.3474548685139625,0.0,29.0,H5,392,Reporter code identified,True
+JPN,Japan,2019,42,Leather articles and travel goods,6356400423.172,H5,9.77916668653488,11.2166666984558,20.0,H5,392,Reporter code identified,True
+JPN,Japan,2019,61,Knitted apparel,13664980213.777,H5,8.982261531757867,8.96666669845581,106.0,H5,392,Reporter code identified,True
+JPN,Japan,2019,62,Non-knitted apparel,14307497811.425,H5,9.05778273514338,9.55000019073486,112.0,H5,392,Reporter code identified,True
+JPN,Japan,2019,64,Footwear,5354858917.087,H5,17.096830444335943,17.5666675567627,25.0,H5,392,Reporter code identified,True
+JPN,Japan,2019,71,"Precious metals, gemstones and jewellery",12842575369.054,H5,0.974842759798158,0.0,53.0,H5,392,Reporter code identified,True
+JPN,Japan,2019,91,Clocks and watches,3466550135.121,H5,0.1836734693877551,0.0,49.0,H5,392,Reporter code identified,True
+JPN,Japan,2020,33,"Perfumes, cosmetics and toiletries",3365050518.09,H5,1.3474548685139625,0.0,29.0,H5,392,Reporter code identified,True
+JPN,Japan,2020,42,Leather articles and travel goods,5084623680.043,H5,9.77916668653488,11.2166666984558,20.0,H5,392,Reporter code identified,True
+JPN,Japan,2020,61,Knitted apparel,11987336742.072,H5,8.979588571584458,8.96666669845581,106.0,H5,392,Reporter code identified,True
+JPN,Japan,2020,62,Non-knitted apparel,11970624572.464,H5,9.05778273514338,9.55000019073486,112.0,H5,392,Reporter code identified,True
+JPN,Japan,2020,64,Footwear,4433189091.247,H5,16.19931427001953,16.8500003814697,25.0,H5,392,Reporter code identified,True
+JPN,Japan,2020,71,"Precious metals, gemstones and jewellery",16143706681.517,H5,0.974842759798158,0.0,53.0,H5,392,Reporter code identified,True
+JPN,Japan,2020,91,Clocks and watches,2561197643.922,H5,0.1836734693877551,0.0,49.0,H5,392,Reporter code identified,True
+JPN,Japan,2021,33,"Perfumes, cosmetics and toiletries",3550926915.825,H5,1.3474548685139625,0.0,29.0,H5,392,Reporter code identified,True
+JPN,Japan,2021,42,Leather articles and travel goods,5226427068.819,H5,9.77916668653488,11.2166666984558,20.0,H5,392,Reporter code identified,True
+JPN,Japan,2021,61,Knitted apparel,12520395223.885,H5,8.978688055614263,8.96666669845581,106.0,H5,392,Reporter code identified,True
+JPN,Japan,2021,62,Non-knitted apparel,11301771285.584,H5,9.056711307593746,9.55000019073486,112.0,H5,392,Reporter code identified,True
+JPN,Japan,2021,64,Footwear,4544594620.079,H5,16.19931427001953,16.8500003814697,25.0,H5,392,Reporter code identified,True
+JPN,Japan,2021,71,"Precious metals, gemstones and jewellery",24106551873.879,H5,0.974842759798158,0.0,53.0,H5,392,Reporter code identified,True
+JPN,Japan,2021,91,Clocks and watches,2838681615.704,H5,0.1836734693877551,0.0,49.0,H5,392,Reporter code identified,True
+JPN,Japan,2022,33,"Perfumes, cosmetics and toiletries",3504794118.834,H6,1.3474548685139625,0.0,29.0,H6,392,Reporter code identified,True
+JPN,Japan,2022,42,Leather articles and travel goods,5775518215.387,H6,9.77916668653488,11.2166666984558,20.0,H6,392,Reporter code identified,True
+JPN,Japan,2022,61,Knitted apparel,13062974752.561,H6,8.968939628241205,8.600000381469725,106.0,H6,392,Reporter code identified,True
+JPN,Japan,2022,62,Non-knitted apparel,12058816657.552,H6,8.911073730542103,9.55000019073486,104.0,H6,392,Reporter code identified,True
+JPN,Japan,2022,64,Footwear,5223081054.55,H6,16.31931434631348,16.8500003814697,25.0,H6,392,Reporter code identified,True
+JPN,Japan,2022,71,"Precious metals, gemstones and jewellery",20303609770.011,H6,0.9393939321691342,0.0,55.0,H6,392,Reporter code identified,True
+JPN,Japan,2022,91,Clocks and watches,2921737088.847,H6,0.1875,0.0,48.0,H6,392,Reporter code identified,True
+JPN,Japan,2023,33,"Perfumes, cosmetics and toiletries",3655067169.082,H6,1.3474548685139625,0.0,29.0,H6,392,Reporter code identified,True
+JPN,Japan,2023,42,Leather articles and travel goods,6496658529.486,H6,9.77916668653488,11.2166666984558,20.0,H6,392,Reporter code identified,True
+JPN,Japan,2023,61,Knitted apparel,12015864048.525,H6,8.96893963273967,8.600000381469725,106.0,H6,392,Reporter code identified,True
+JPN,Japan,2023,62,Non-knitted apparel,11732232189.526,H6,8.911073730542103,9.55000019073486,104.0,H6,392,Reporter code identified,True
+JPN,Japan,2023,64,Footwear,5155645079.974,H6,16.31931434631348,16.8500003814697,25.0,H6,392,Reporter code identified,True
+JPN,Japan,2023,71,"Precious metals, gemstones and jewellery",15000639416.684,H6,0.9393939321691342,0.0,55.0,H6,392,Reporter code identified,True
+JPN,Japan,2023,91,Clocks and watches,3425074031.282,H6,0.1875,0.0,48.0,H6,392,Reporter code identified,True
+JPN,Japan,2024,33,"Perfumes, cosmetics and toiletries",3890865231.923,H6,,,,,,,
+JPN,Japan,2024,42,Leather articles and travel goods,6728357443.596,H6,,,,,,,
+JPN,Japan,2024,61,Knitted apparel,11859461956.682,H6,,,,,,,
+JPN,Japan,2024,62,Non-knitted apparel,10983203694.385,H6,,,,,,,
+JPN,Japan,2024,64,Footwear,4856911150.281,H6,,,,,,,
+JPN,Japan,2024,71,"Precious metals, gemstones and jewellery",15154371739.837,H6,,,,,,,
+JPN,Japan,2024,91,Clocks and watches,3595967254.983,H6,,,,,,,
+KOR,South Korea,2010,33,"Perfumes, cosmetics and toiletries",1265393359.0,H3,8.66193626666891,6.5,29.0,H3,410,Reporter code identified,True
+KOR,South Korea,2010,42,Leather articles and travel goods,1324876286.0,H3,9.25,8.0,20.0,H3,410,Reporter code identified,True
+KOR,South Korea,2010,61,Knitted apparel,1320816778.0,H3,12.764150943396226,13.0,106.0,H3,410,Reporter code identified,True
+KOR,South Korea,2010,62,Non-knitted apparel,2803329471.0,H3,12.513274336283185,13.0,113.0,H3,410,Reporter code identified,True
+KOR,South Korea,2010,64,Footwear,1260509503.0,H3,11.653846153846153,13.0,26.0,H3,410,Reporter code identified,True
+KOR,South Korea,2010,71,"Precious metals, gemstones and jewellery",3709923270.0,H3,4.506289306676613,3.0,53.0,H3,410,Reporter code identified,True
+KOR,South Korea,2010,91,Clocks and watches,403292400.0,H3,7.705882352941177,8.0,51.0,H3,410,Reporter code identified,True
+KOR,South Korea,2011,33,"Perfumes, cosmetics and toiletries",1460346279.0,H3,8.66193626666891,6.5,29.0,H3,410,Reporter code identified,True
+KOR,South Korea,2011,42,Leather articles and travel goods,1778520504.0,H3,9.25,8.0,20.0,H3,410,Reporter code identified,True
+KOR,South Korea,2011,61,Knitted apparel,1777039330.0,H3,12.764150943396226,13.0,106.0,H3,410,Reporter code identified,True
+KOR,South Korea,2011,62,Non-knitted apparel,3944973338.0,H3,12.513274336283185,13.0,113.0,H3,410,Reporter code identified,True
+KOR,South Korea,2011,64,Footwear,1672112068.0,H3,11.653846153846153,13.0,26.0,H3,410,Reporter code identified,True
+KOR,South Korea,2011,71,"Precious metals, gemstones and jewellery",4613546988.0,H3,4.506289306676613,3.0,53.0,H3,410,Reporter code identified,True
+KOR,South Korea,2011,91,Clocks and watches,525985689.0,H3,7.705882352941177,8.0,51.0,H3,410,Reporter code identified,True
+KOR,South Korea,2012,33,"Perfumes, cosmetics and toiletries",1494761764.0,H4,8.429177645979255,6.5,29.0,H4,410,Reporter code identified,True
+KOR,South Korea,2012,42,Leather articles and travel goods,1891912561.0,H4,9.25,8.0,20.0,H4,410,Reporter code identified,True
+KOR,South Korea,2012,61,Knitted apparel,1897173144.0,H4,12.622641509433961,13.0,106.0,H4,410,Reporter code identified,True
+KOR,South Korea,2012,62,Non-knitted apparel,4006493060.0,H4,12.375,13.0,112.0,H4,410,Reporter code identified,True
+KOR,South Korea,2012,64,Footwear,1820903160.0,H4,11.8,13.0,25.0,H4,410,Reporter code identified,True
+KOR,South Korea,2012,71,"Precious metals, gemstones and jewellery",3891704280.0,H4,4.506289306676613,3.0,53.0,H4,410,Reporter code identified,True
+KOR,South Korea,2012,91,Clocks and watches,567851359.0,H4,7.6938775510204085,8.0,49.0,H4,410,Reporter code identified,True
+KOR,South Korea,2013,33,"Perfumes, cosmetics and toiletries",1546451691.0,H4,8.429177645979255,6.5,29.0,H4,410,Reporter code identified,True
+KOR,South Korea,2013,42,Leather articles and travel goods,2006303236.0,H4,9.25,8.0,20.0,H4,410,Reporter code identified,True
+KOR,South Korea,2013,61,Knitted apparel,2237116580.0,H4,12.622641509433961,13.0,106.0,H4,410,Reporter code identified,True
+KOR,South Korea,2013,62,Non-knitted apparel,4898167150.0,H4,12.375,13.0,112.0,H4,410,Reporter code identified,True
+KOR,South Korea,2013,64,Footwear,2029764878.0,H4,11.8,13.0,25.0,H4,410,Reporter code identified,True
+KOR,South Korea,2013,71,"Precious metals, gemstones and jewellery",3680261219.0,H4,4.506289306676613,3.0,53.0,H4,410,Reporter code identified,True
+KOR,South Korea,2013,91,Clocks and watches,627598906.0,H4,7.6938775510204085,8.0,49.0,H4,410,Reporter code identified,True
+KOR,South Korea,2014,33,"Perfumes, cosmetics and toiletries",1690799609.0,H4,8.429177645979255,6.5,29.0,H4,410,Reporter code identified,True
+KOR,South Korea,2014,42,Leather articles and travel goods,2207847247.0,H4,9.25,8.0,20.0,H4,410,Reporter code identified,True
+KOR,South Korea,2014,61,Knitted apparel,2460507566.0,H4,12.622641509433961,13.0,106.0,H4,410,Reporter code identified,True
+KOR,South Korea,2014,62,Non-knitted apparel,5572166236.0,H4,12.375,13.0,112.0,H4,410,Reporter code identified,True
+KOR,South Korea,2014,64,Footwear,2319633079.0,H4,11.8,13.0,25.0,H4,410,Reporter code identified,True
+KOR,South Korea,2014,71,"Precious metals, gemstones and jewellery",3737664015.0,H4,4.506289306676613,3.0,53.0,H4,410,Reporter code identified,True
+KOR,South Korea,2014,91,Clocks and watches,743634701.0,H4,7.6938775510204085,8.0,49.0,H4,410,Reporter code identified,True
+KOR,South Korea,2015,33,"Perfumes, cosmetics and toiletries",1719082195.0,H4,8.429177645979255,6.5,29.0,H4,410,Reporter code identified,True
+KOR,South Korea,2015,42,Leather articles and travel goods,2110662480.0,H4,9.25,8.0,20.0,H4,410,Reporter code identified,True
+KOR,South Korea,2015,61,Knitted apparel,2686201358.0,H4,12.622641509433961,13.0,106.0,H4,410,Reporter code identified,True
+KOR,South Korea,2015,62,Non-knitted apparel,5371998458.0,H4,12.375,13.0,112.0,H4,410,Reporter code identified,True
+KOR,South Korea,2015,64,Footwear,2364681004.0,H4,11.8,13.0,25.0,H4,410,Reporter code identified,True
+KOR,South Korea,2015,71,"Precious metals, gemstones and jewellery",3538596173.0,H4,4.506289306676613,3.0,53.0,H4,410,Reporter code identified,True
+KOR,South Korea,2015,91,Clocks and watches,663573137.0,H4,7.6938775510204085,8.0,49.0,H4,410,Reporter code identified,True
+KOR,South Korea,2016,33,"Perfumes, cosmetics and toiletries",1778908294.0,H4,8.429177645979255,6.5,29.0,H4,410,Reporter code identified,True
+KOR,South Korea,2016,42,Leather articles and travel goods,2220354920.0,H4,9.25,8.0,20.0,H4,410,Reporter code identified,True
+KOR,South Korea,2016,61,Knitted apparel,2897495659.0,H4,12.622641509433961,13.0,106.0,H4,410,Reporter code identified,True
+KOR,South Korea,2016,62,Non-knitted apparel,5272063654.0,H4,12.375,13.0,112.0,H4,410,Reporter code identified,True
+KOR,South Korea,2016,64,Footwear,2534788383.0,H4,11.8,13.0,25.0,H4,410,Reporter code identified,True
+KOR,South Korea,2016,71,"Precious metals, gemstones and jewellery",3096554991.0,H4,4.506289306676613,3.0,53.0,H4,410,Reporter code identified,True
+KOR,South Korea,2016,91,Clocks and watches,681009208.0,H4,7.6938775510204085,8.0,49.0,H4,410,Reporter code identified,True
+KOR,South Korea,2017,33,"Perfumes, cosmetics and toiletries",1917332299.0,H5,8.429177645979255,6.5,29.0,H5,410,Reporter code identified,True
+KOR,South Korea,2017,42,Leather articles and travel goods,2421590011.0,H5,9.25,8.0,20.0,H5,410,Reporter code identified,True
+KOR,South Korea,2017,61,Knitted apparel,3124387953.0,H5,12.622641509433961,13.0,106.0,H5,410,Reporter code identified,True
+KOR,South Korea,2017,62,Non-knitted apparel,5664011990.0,H5,12.375,13.0,112.0,H5,410,Reporter code identified,True
+KOR,South Korea,2017,64,Footwear,2794916181.0,H5,11.8,13.0,25.0,H5,410,Reporter code identified,True
+KOR,South Korea,2017,71,"Precious metals, gemstones and jewellery",4231848306.0,H5,4.506289306676613,3.0,53.0,H5,410,Reporter code identified,True
+KOR,South Korea,2017,91,Clocks and watches,723908004.0,H5,7.6938775510204085,8.0,49.0,H5,410,Reporter code identified,True
+KOR,South Korea,2018,33,"Perfumes, cosmetics and toiletries",2013228211.0,H5,8.429177645979255,6.5,29.0,H5,410,Reporter code identified,True
+KOR,South Korea,2018,42,Leather articles and travel goods,2761608416.0,H5,9.25,8.0,20.0,H5,410,Reporter code identified,True
+KOR,South Korea,2018,61,Knitted apparel,3631321586.0,H5,12.622641509433961,13.0,106.0,H5,410,Reporter code identified,True
+KOR,South Korea,2018,62,Non-knitted apparel,6540679116.0,H5,12.375,13.0,112.0,H5,410,Reporter code identified,True
+KOR,South Korea,2018,64,Footwear,3194977091.0,H5,11.8,13.0,25.0,H5,410,Reporter code identified,True
+KOR,South Korea,2018,71,"Precious metals, gemstones and jewellery",3384661130.0,H5,4.506289306676613,3.0,53.0,H5,410,Reporter code identified,True
+KOR,South Korea,2018,91,Clocks and watches,990514908.0,H5,7.6938775510204085,8.0,49.0,H5,410,Reporter code identified,True
+KOR,South Korea,2019,33,"Perfumes, cosmetics and toiletries",1994213017.0,H5,8.429177645979255,6.5,29.0,H5,410,Reporter code identified,True
+KOR,South Korea,2019,42,Leather articles and travel goods,3073034262.0,H5,9.25,8.0,20.0,H5,410,Reporter code identified,True
+KOR,South Korea,2019,61,Knitted apparel,3909309075.0,H5,12.622641509433961,13.0,106.0,H5,410,Reporter code identified,True
+KOR,South Korea,2019,62,Non-knitted apparel,6490685563.0,H5,12.375,13.0,112.0,H5,410,Reporter code identified,True
+KOR,South Korea,2019,64,Footwear,3265080826.0,H5,11.8,13.0,25.0,H5,410,Reporter code identified,True
+KOR,South Korea,2019,71,"Precious metals, gemstones and jewellery",4082037497.0,H5,4.506289306676613,3.0,53.0,H5,410,Reporter code identified,True
+KOR,South Korea,2019,91,Clocks and watches,1015488171.0,H5,7.6938775510204085,8.0,49.0,H5,410,Reporter code identified,True
+KOR,South Korea,2020,33,"Perfumes, cosmetics and toiletries",1851106350.0,H5,8.429177645979255,6.5,29.0,H5,410,Reporter code identified,True
+KOR,South Korea,2020,42,Leather articles and travel goods,3244479994.0,H5,9.25,8.0,20.0,H5,410,Reporter code identified,True
+KOR,South Korea,2020,61,Knitted apparel,3697055279.0,H5,12.622641509433961,13.0,106.0,H5,410,Reporter code identified,True
+KOR,South Korea,2020,62,Non-knitted apparel,5387171641.0,H5,12.375,13.0,112.0,H5,410,Reporter code identified,True
+KOR,South Korea,2020,64,Footwear,3076927967.0,H5,11.8,13.0,25.0,H5,410,Reporter code identified,True
+KOR,South Korea,2020,71,"Precious metals, gemstones and jewellery",5031568340.0,H5,4.506289306676613,3.0,53.0,H5,410,Reporter code identified,True
+KOR,South Korea,2020,91,Clocks and watches,843867829.0,H5,7.6938775510204085,8.0,49.0,H5,410,Reporter code identified,True
+KOR,South Korea,2021,33,"Perfumes, cosmetics and toiletries",2006960499.0,H5,8.429177645979255,6.5,29.0,H5,410,Reporter code identified,True
+KOR,South Korea,2021,42,Leather articles and travel goods,3915935275.0,H5,9.25,8.0,20.0,H5,410,Reporter code identified,True
+KOR,South Korea,2021,61,Knitted apparel,4382404472.0,H5,12.622641509433961,13.0,106.0,H5,410,Reporter code identified,True
+KOR,South Korea,2021,62,Non-knitted apparel,6151813853.0,H5,12.375,13.0,112.0,H5,410,Reporter code identified,True
+KOR,South Korea,2021,64,Footwear,3420171557.0,H5,11.8,13.0,25.0,H5,410,Reporter code identified,True
+KOR,South Korea,2021,71,"Precious metals, gemstones and jewellery",8772062827.0,H5,4.506289306676613,3.0,53.0,H5,410,Reporter code identified,True
+KOR,South Korea,2021,91,Clocks and watches,1072306159.0,H5,7.6938775510204085,8.0,49.0,H5,410,Reporter code identified,True
+KOR,South Korea,2022,33,"Perfumes, cosmetics and toiletries",2061840005.0,H6,8.429177645979255,6.5,29.0,H6,410,Reporter code identified,True
+KOR,South Korea,2022,42,Leather articles and travel goods,4222482519.0,H6,9.25,8.0,20.0,H6,410,Reporter code identified,True
+KOR,South Korea,2022,61,Knitted apparel,5047163721.0,H6,12.622641509433961,13.0,106.0,H6,410,Reporter code identified,True
+KOR,South Korea,2022,62,Non-knitted apparel,7203141947.0,H6,12.326923076923077,13.0,104.0,H6,410,Reporter code identified,True
+KOR,South Korea,2022,64,Footwear,4103486230.0,H6,11.8,13.0,25.0,H6,410,Reporter code identified,True
+KOR,South Korea,2022,71,"Precious metals, gemstones and jewellery",6693593990.0,H6,4.524242422797463,3.83333325386047,55.0,H6,410,Reporter code identified,True
+KOR,South Korea,2022,91,Clocks and watches,1002201012.0,H6,7.6875,8.0,48.0,H6,410,Reporter code identified,True
+KOR,South Korea,2023,33,"Perfumes, cosmetics and toiletries",2046130234.0,H6,8.429177645979255,6.5,29.0,H6,410,Reporter code identified,True
+KOR,South Korea,2023,42,Leather articles and travel goods,4068152288.0,H6,9.25,8.0,20.0,H6,410,Reporter code identified,True
+KOR,South Korea,2023,61,Knitted apparel,4842235044.0,H6,12.622641509433961,13.0,106.0,H6,410,Reporter code identified,True
+KOR,South Korea,2023,62,Non-knitted apparel,7149303954.0,H6,12.326923076923077,13.0,104.0,H6,410,Reporter code identified,True
+KOR,South Korea,2023,64,Footwear,3891515295.0,H6,11.8,13.0,25.0,H6,410,Reporter code identified,True
+KOR,South Korea,2023,71,"Precious metals, gemstones and jewellery",5206760877.0,H6,4.524242422797463,3.83333325386047,55.0,H6,410,Reporter code identified,True
+KOR,South Korea,2023,91,Clocks and watches,964619561.0,H6,7.6875,8.0,48.0,H6,410,Reporter code identified,True
+KOR,South Korea,2024,33,"Perfumes, cosmetics and toiletries",2054969161.0,H6,,,,,,,
+KOR,South Korea,2024,42,Leather articles and travel goods,3850425559.0,H6,,,,,,,
+KOR,South Korea,2024,61,Knitted apparel,5083166307.0,H6,,,,,,,
+KOR,South Korea,2024,62,Non-knitted apparel,7285026704.0,H6,,,,,,,
+KOR,South Korea,2024,64,Footwear,3628105234.0,H6,,,,,,,
+KOR,South Korea,2024,71,"Precious metals, gemstones and jewellery",6557080469.0,H6,,,,,,,
+KOR,South Korea,2024,91,Clocks and watches,1048211193.0,H6,,,,,,,
+MEX,Mexico,2010,33,"Perfumes, cosmetics and toiletries",1640238636.0,H3,7.405582913037004,10.0,29.0,H3,484,Reporter code identified,True
+MEX,Mexico,2010,42,Leather articles and travel goods,578580098.0,H3,25.916666662693025,30.0,20.0,H3,484,Reporter code identified,True
+MEX,Mexico,2010,61,Knitted apparel,1101553807.0,H3,30.0,30.0,106.0,H3,484,Reporter code identified,True
+MEX,Mexico,2010,62,Non-knitted apparel,983027224.0,H3,30.0,30.0,113.0,H3,484,Reporter code identified,True
+MEX,Mexico,2010,64,Footwear,640531887.0,H3,18.36080580491286,21.25,26.0,H3,484,Reporter code identified,True
+MEX,Mexico,2010,71,"Precious metals, gemstones and jewellery",1075515619.0,H3,3.7264150943396226,0.0,53.0,H3,484,Reporter code identified,True
+MEX,Mexico,2010,91,Clocks and watches,283316797.0,H3,6.911764705882353,5.0,51.0,H3,484,Reporter code identified,True
+MEX,Mexico,2011,33,"Perfumes, cosmetics and toiletries",1882952598.0,H3,7.405582913037004,10.0,29.0,H3,484,Reporter code identified,True
+MEX,Mexico,2011,42,Leather articles and travel goods,668500397.0,H3,21.62499996423721,25.0,20.0,H3,484,Reporter code identified,True
+MEX,Mexico,2011,61,Knitted apparel,1320867193.0,H3,26.202830188679247,25.0,106.0,H3,484,Reporter code identified,True
+MEX,Mexico,2011,62,Non-knitted apparel,1176308876.0,H3,27.348820053370652,27.5,113.0,H3,484,Reporter code identified,True
+MEX,Mexico,2011,64,Footwear,768375598.0,H3,15.548992707179142,16.25,26.0,H3,484,Reporter code identified,True
+MEX,Mexico,2011,71,"Precious metals, gemstones and jewellery",1269278026.0,H3,3.7264150943396226,0.0,53.0,H3,484,Reporter code identified,True
+MEX,Mexico,2011,91,Clocks and watches,380596727.0,H3,0.0,0.0,51.0,H3,484,Reporter code identified,True
+MEX,Mexico,2012,33,"Perfumes, cosmetics and toiletries",2014518548.0,H4,7.405582913037004,10.0,29.0,H3,484,Reporter code identified,False
+MEX,Mexico,2012,42,Leather articles and travel goods,763629768.0,H4,17.33333331346512,20.0,20.0,H3,484,Reporter code identified,False
+MEX,Mexico,2012,61,Knitted apparel,1427522743.0,H4,21.202830188679247,20.0,106.0,H3,484,Reporter code identified,False
+MEX,Mexico,2012,62,Non-knitted apparel,1258996986.0,H4,22.393067840981274,22.5,113.0,H3,484,Reporter code identified,False
+MEX,Mexico,2012,64,Footwear,871500245.0,H4,15.548992707179142,16.25,26.0,H3,484,Reporter code identified,False
+MEX,Mexico,2012,71,"Precious metals, gemstones and jewellery",1227858827.0,H4,3.7264150943396226,0.0,53.0,H3,484,Reporter code identified,False
+MEX,Mexico,2012,91,Clocks and watches,380485747.0,H4,0.0,0.0,51.0,H3,484,Reporter code identified,False
+MEX,Mexico,2013,33,"Perfumes, cosmetics and toiletries",2133987568.0,H4,7.405582913037004,10.0,29.0,H4,484,Reporter code identified,True
+MEX,Mexico,2013,42,Leather articles and travel goods,791282026.0,H4,17.33333331346512,20.0,20.0,H4,484,Reporter code identified,True
+MEX,Mexico,2013,61,Knitted apparel,1581751509.0,H4,21.014150943396228,20.0,106.0,H4,484,Reporter code identified,True
+MEX,Mexico,2013,62,Non-knitted apparel,1369011803.0,H4,21.29464280605316,20.0,112.0,H4,484,Reporter code identified,True
+MEX,Mexico,2013,64,Footwear,913634046.0,H4,14.060476160049438,15.0,25.0,H4,484,Reporter code identified,True
+MEX,Mexico,2013,71,"Precious metals, gemstones and jewellery",1236012138.0,H4,2.9952830188679247,0.0,53.0,H4,484,Reporter code identified,True
+MEX,Mexico,2013,91,Clocks and watches,379605866.0,H4,0.0,0.0,49.0,H4,484,Reporter code identified,True
+MEX,Mexico,2014,33,"Perfumes, cosmetics and toiletries",2590120864.0,H4,7.405582913037004,10.0,29.0,H4,484,Reporter code identified,True
+MEX,Mexico,2014,42,Leather articles and travel goods,908390116.0,H4,17.33333331346512,20.0,20.0,H4,484,Reporter code identified,True
+MEX,Mexico,2014,61,Knitted apparel,1745818702.0,H4,21.014150943396228,20.0,106.0,H4,484,Reporter code identified,True
+MEX,Mexico,2014,62,Non-knitted apparel,1532955046.0,H4,21.29464280605316,20.0,112.0,H4,484,Reporter code identified,True
+MEX,Mexico,2014,64,Footwear,1009548963.0,H4,14.060476160049438,15.0,25.0,H4,484,Reporter code identified,True
+MEX,Mexico,2014,71,"Precious metals, gemstones and jewellery",1296643972.0,H4,2.9952830188679247,0.0,53.0,H4,484,Reporter code identified,True
+MEX,Mexico,2014,91,Clocks and watches,390936494.0,H4,0.0,0.0,49.0,H4,484,Reporter code identified,True
+MEX,Mexico,2015,33,"Perfumes, cosmetics and toiletries",2666614114.0,H4,7.405582913037004,10.0,29.0,H4,484,Reporter code identified,True
+MEX,Mexico,2015,42,Leather articles and travel goods,905984183.0,H4,17.33333331346512,20.0,20.0,H4,484,Reporter code identified,True
+MEX,Mexico,2015,61,Knitted apparel,1864816152.0,H4,20.0,20.0,106.0,H4,484,Reporter code identified,True
+MEX,Mexico,2015,62,Non-knitted apparel,1597748291.0,H4,20.0,20.0,112.0,H4,484,Reporter code identified,True
+MEX,Mexico,2015,64,Footwear,1026974377.0,H4,12.759047555923463,15.0,25.0,H4,484,Reporter code identified,True
+MEX,Mexico,2015,71,"Precious metals, gemstones and jewellery",1322636625.0,H4,2.9952830188679247,0.0,53.0,H4,484,Reporter code identified,True
+MEX,Mexico,2015,91,Clocks and watches,394046035.0,H4,0.0,0.0,49.0,H4,484,Reporter code identified,True
+MEX,Mexico,2016,33,"Perfumes, cosmetics and toiletries",2780101273.0,H4,7.405582913037004,10.0,29.0,H4,484,Reporter code identified,True
+MEX,Mexico,2016,42,Leather articles and travel goods,872190014.0,H4,17.33333331346512,20.0,20.0,H4,484,Reporter code identified,True
+MEX,Mexico,2016,61,Knitted apparel,1826680591.0,H4,21.014150943396228,20.0,106.0,H4,484,Reporter code identified,True
+MEX,Mexico,2016,62,Non-knitted apparel,1599223578.0,H4,21.29464280605316,20.0,112.0,H4,484,Reporter code identified,True
+MEX,Mexico,2016,64,Footwear,1016631724.0,H4,14.56070698738099,16.6666660308838,25.0,H4,484,Reporter code identified,True
+MEX,Mexico,2016,71,"Precious metals, gemstones and jewellery",1042558519.0,H4,2.9952830188679247,0.0,53.0,H4,484,Reporter code identified,True
+MEX,Mexico,2016,91,Clocks and watches,370712768.0,H4,0.0,0.0,49.0,H4,484,Reporter code identified,True
+MEX,Mexico,2017,33,"Perfumes, cosmetics and toiletries",3039647508.0,H4,7.405582913037004,10.0,29.0,H4,484,Reporter code identified,True
+MEX,Mexico,2017,42,Leather articles and travel goods,835119026.0,H4,17.33333331346512,20.0,20.0,H4,484,Reporter code identified,True
+MEX,Mexico,2017,61,Knitted apparel,1767407058.0,H4,21.014150943396228,20.0,106.0,H4,484,Reporter code identified,True
+MEX,Mexico,2017,62,Non-knitted apparel,1561386487.0,H4,21.362847191946848,20.0,112.0,H4,484,Reporter code identified,True
+MEX,Mexico,2017,64,Footwear,1105145944.0,H4,12.377777719497683,10.0,25.0,H4,484,Reporter code identified,True
+MEX,Mexico,2017,71,"Precious metals, gemstones and jewellery",924444484.0,H4,2.9952830188679247,0.0,53.0,H4,484,Reporter code identified,True
+MEX,Mexico,2017,91,Clocks and watches,355714880.0,H4,0.0,0.0,49.0,H4,484,Reporter code identified,True
+MEX,Mexico,2018,33,"Perfumes, cosmetics and toiletries",3192523967.0,H4,7.405582913037004,10.0,29.0,H4,484,Reporter code identified,True
+MEX,Mexico,2018,42,Leather articles and travel goods,991541363.0,H4,17.33333331346512,20.0,20.0,H4,484,Reporter code identified,True
+MEX,Mexico,2018,61,Knitted apparel,2020821255.0,H4,20.691374688778282,20.0,106.0,H4,484,Reporter code identified,True
+MEX,Mexico,2018,62,Non-knitted apparel,1756001395.0,H4,20.916396158082144,20.0,112.0,H4,484,Reporter code identified,True
+MEX,Mexico,2018,64,Footwear,1157510334.0,H4,14.401868562698368,16.6666660308838,25.0,H4,484,Reporter code identified,True
+MEX,Mexico,2018,71,"Precious metals, gemstones and jewellery",1036708728.0,H4,2.9952830188679247,0.0,53.0,H4,484,Reporter code identified,True
+MEX,Mexico,2018,91,Clocks and watches,374380538.0,H4,0.0,0.0,49.0,H4,484,Reporter code identified,True
+MEX,Mexico,2019,33,"Perfumes, cosmetics and toiletries",3288055489.0,H4,7.405582913037004,10.0,29.0,H4,484,Reporter code identified,True
+MEX,Mexico,2019,42,Leather articles and travel goods,989774600.0,H4,17.33333331346512,20.0,20.0,H4,484,Reporter code identified,True
+MEX,Mexico,2019,61,Knitted apparel,2125944432.0,H4,21.06289309375691,20.0,106.0,H4,484,Reporter code identified,True
+MEX,Mexico,2019,62,Non-knitted apparel,1821051237.0,H4,21.47591996192932,20.0,112.0,H4,484,Reporter code identified,True
+MEX,Mexico,2019,64,Footwear,1286819243.0,H4,14.56070698738099,16.6666660308838,25.0,H4,484,Reporter code identified,True
+MEX,Mexico,2019,71,"Precious metals, gemstones and jewellery",997668356.0,H4,2.9952830188679247,0.0,53.0,H4,484,Reporter code identified,True
+MEX,Mexico,2019,91,Clocks and watches,368309929.0,H4,0.0,0.0,49.0,H4,484,Reporter code identified,True
+MEX,Mexico,2020,33,"Perfumes, cosmetics and toiletries",3100876756.0,H4,7.405582913037004,10.0,29.0,H4,484,Reporter code identified,True
+MEX,Mexico,2020,42,Leather articles and travel goods,694507736.0,H4,17.33333331346512,20.0,20.0,H4,484,Reporter code identified,True
+MEX,Mexico,2020,61,Knitted apparel,1755536294.0,H4,21.086552871848053,20.0,106.0,H4,484,Reporter code identified,True
+MEX,Mexico,2020,62,Non-knitted apparel,1281730092.0,H4,21.486893364361354,20.0,112.0,H4,484,Reporter code identified,True
+MEX,Mexico,2020,64,Footwear,874084227.0,H4,14.636001062393195,16.6666660308838,25.0,H4,484,Reporter code identified,True
+MEX,Mexico,2020,71,"Precious metals, gemstones and jewellery",670704812.0,H4,2.9952830188679247,0.0,53.0,H4,484,Reporter code identified,True
+MEX,Mexico,2020,91,Clocks and watches,249932836.0,H4,0.0,0.0,49.0,H4,484,Reporter code identified,True
+MEX,Mexico,2021,33,"Perfumes, cosmetics and toiletries",3509922923.0,H5,,,,,,,
+MEX,Mexico,2021,42,Leather articles and travel goods,810222693.0,H5,,,,,,,
+MEX,Mexico,2021,61,Knitted apparel,2599222192.0,H5,,,,,,,
+MEX,Mexico,2021,62,Non-knitted apparel,1632591564.0,H5,,,,,,,
+MEX,Mexico,2021,64,Footwear,1219007763.0,H5,,,,,,,
+MEX,Mexico,2021,71,"Precious metals, gemstones and jewellery",1187079854.0,H5,,,,,,,
+MEX,Mexico,2021,91,Clocks and watches,353095219.0,H5,,,,,,,
+MEX,Mexico,2022,33,"Perfumes, cosmetics and toiletries",3993947707.0,H6,7.413793087005615,10.0,29.0,H5,484,Reporter code identified,False
+MEX,Mexico,2022,42,Leather articles and travel goods,1140926003.0,H6,17.125,20.0,20.0,H5,484,Reporter code identified,False
+MEX,Mexico,2022,61,Knitted apparel,3470405959.0,H6,21.014150943396228,20.0,106.0,H5,484,Reporter code identified,False
+MEX,Mexico,2022,62,Non-knitted apparel,2330343865.0,H6,21.331845215388707,20.0,112.0,H5,484,Reporter code identified,False
+MEX,Mexico,2022,64,Footwear,1790155691.0,H6,14.183809556961059,15.0,25.0,H5,484,Reporter code identified,False
+MEX,Mexico,2022,71,"Precious metals, gemstones and jewellery",1477614149.0,H6,3.097484273730584,0.0,53.0,H5,484,Reporter code identified,False
+MEX,Mexico,2022,91,Clocks and watches,421925042.0,H6,0.0,0.0,49.0,H5,484,Reporter code identified,False
+MEX,Mexico,2023,33,"Perfumes, cosmetics and toiletries",4531004610.0,H6,7.413793087005615,10.0,29.0,H5,484,Reporter code identified,False
+MEX,Mexico,2023,42,Leather articles and travel goods,1156619375.0,H6,17.125,20.0,20.0,H5,484,Reporter code identified,False
+MEX,Mexico,2023,61,Knitted apparel,3636850579.0,H6,21.014150943396228,20.0,106.0,H5,484,Reporter code identified,False
+MEX,Mexico,2023,62,Non-knitted apparel,2614795236.0,H6,21.331845215388707,20.0,112.0,H5,484,Reporter code identified,False
+MEX,Mexico,2023,64,Footwear,1888935233.0,H6,14.183809556961059,15.0,25.0,H5,484,Reporter code identified,False
+MEX,Mexico,2023,71,"Precious metals, gemstones and jewellery",1603111821.0,H6,3.097484273730584,0.0,53.0,H5,484,Reporter code identified,False
+MEX,Mexico,2023,91,Clocks and watches,471465018.0,H6,0.0,0.0,49.0,H5,484,Reporter code identified,False
+MEX,Mexico,2024,33,"Perfumes, cosmetics and toiletries",5559054954.0,H6,,,,,,,
+MEX,Mexico,2024,42,Leather articles and travel goods,1379969703.0,H6,,,,,,,
+MEX,Mexico,2024,61,Knitted apparel,4287185586.0,H6,,,,,,,
+MEX,Mexico,2024,62,Non-knitted apparel,2985952513.0,H6,,,,,,,
+MEX,Mexico,2024,64,Footwear,2163129914.0,H6,,,,,,,
+MEX,Mexico,2024,71,"Precious metals, gemstones and jewellery",1854607989.0,H6,,,,,,,
+MEX,Mexico,2024,91,Clocks and watches,558299404.0,H6,,,,,,,
+SAU,Saudi Arabia,2010,33,"Perfumes, cosmetics and toiletries",1103454446.0,H3,5.299999993422936,5.0,29.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2010,42,Leather articles and travel goods,254005384.0,H3,5.420833349227905,5.0,20.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2010,61,Knitted apparel,534641735.0,H3,5.066037735849057,5.0,106.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2010,62,Non-knitted apparel,1482875187.0,H3,5.035398230088496,5.0,113.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2010,64,Footwear,420441592.0,H3,6.730769230769231,5.0,26.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2010,71,"Precious metals, gemstones and jewellery",1272258124.0,H3,3.1132075471698113,5.0,53.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2010,91,Clocks and watches,353667909.0,H3,5.0,5.0,51.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2011,33,"Perfumes, cosmetics and toiletries",1290154946.0,H3,5.156896558301202,5.0,29.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2011,42,Leather articles and travel goods,369963929.0,H3,5.420833349227905,5.0,20.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2011,61,Knitted apparel,860091475.0,H3,5.066037735849057,5.0,106.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2011,62,Non-knitted apparel,1775261419.0,H3,5.035398230088496,5.0,113.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2011,64,Footwear,499348891.0,H3,6.730769230769231,5.0,26.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2011,71,"Precious metals, gemstones and jewellery",2454013201.0,H3,3.1132075471698113,5.0,53.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2011,91,Clocks and watches,473610992.0,H3,4.901960784313726,5.0,51.0,H3,682,Reporter code identified,True
+SAU,Saudi Arabia,2012,33,"Perfumes, cosmetics and toiletries",1533273383.0,H4,5.0,5.0,29.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2012,42,Leather articles and travel goods,427745601.0,H4,5.0,5.0,20.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2012,61,Knitted apparel,814340485.0,H4,5.0,5.0,106.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2012,62,Non-knitted apparel,1958212848.0,H4,5.0,5.0,112.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2012,64,Footwear,614419435.0,H4,5.0,5.0,25.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2012,71,"Precious metals, gemstones and jewellery",2928271927.0,H4,3.1132075471698113,5.0,53.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2012,91,Clocks and watches,511799840.0,H4,5.0,5.0,49.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2013,33,"Perfumes, cosmetics and toiletries",1555530744.0,H4,5.0,5.0,29.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2013,42,Leather articles and travel goods,447668026.0,H4,5.0,5.0,20.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2013,61,Knitted apparel,801458068.0,H4,5.0,5.0,106.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2013,62,Non-knitted apparel,2191579006.0,H4,5.0,5.0,112.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2013,64,Footwear,675749645.0,H4,5.0,5.0,25.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2013,71,"Precious metals, gemstones and jewellery",5064386330.0,H4,3.1132075471698113,5.0,53.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2013,91,Clocks and watches,559976167.0,H4,5.0,5.0,49.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2014,33,"Perfumes, cosmetics and toiletries",1820493606.0,H4,5.0,5.0,29.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2014,42,Leather articles and travel goods,507199401.0,H4,5.0,5.0,20.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2014,61,Knitted apparel,1031372018.0,H4,5.0,5.0,106.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2014,62,Non-knitted apparel,2222997314.0,H4,5.0,5.0,112.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2014,64,Footwear,777102972.0,H4,5.0,5.0,25.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2014,71,"Precious metals, gemstones and jewellery",5115332093.0,H4,3.1132075471698113,5.0,53.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2014,91,Clocks and watches,658389163.0,H4,5.0,5.0,49.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2015,33,"Perfumes, cosmetics and toiletries",1990290120.342,H4,5.156896558301202,5.0,29.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2015,42,Leather articles and travel goods,546805874.221,H4,5.420833349227905,5.0,20.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2015,61,Knitted apparel,1111477568.522,H4,5.066037735849057,5.0,106.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2015,62,Non-knitted apparel,2530836981.385,H4,5.035714285714286,5.0,112.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2015,64,Footwear,845670202.041,H4,6.6,5.0,25.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2015,71,"Precious metals, gemstones and jewellery",5805914873.46,H4,3.1132075471698113,5.0,53.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2015,91,Clocks and watches,657012441.731,H4,4.8979591836734695,5.0,49.0,H4,682,Reporter code identified,True
+SAU,Saudi Arabia,2016,33,"Perfumes, cosmetics and toiletries",1859082323.85,H4,5.299999993422936,5.0,29.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2016,42,Leather articles and travel goods,524003588.337,H4,5.420833349227905,5.0,20.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2016,61,Knitted apparel,1318358714.613,H4,5.066037735849057,5.0,106.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2016,62,Non-knitted apparel,2106958633.695,H4,5.035398230088496,5.0,113.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2016,64,Footwear,852829332.702,H4,6.730769230769231,5.0,26.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2016,71,"Precious metals, gemstones and jewellery",2967471976.002,H4,3.1132075471698113,5.0,53.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2016,91,Clocks and watches,530904396.963,H4,5.0,5.0,51.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2017,33,"Perfumes, cosmetics and toiletries",1734864864.03,H4,5.0,5.0,29.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2017,42,Leather articles and travel goods,480019106.538,H4,5.0,5.0,20.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2017,61,Knitted apparel,1471917871.98,H4,5.0,5.0,106.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2017,62,Non-knitted apparel,1804121893.546,H4,5.0,5.0,112.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2017,64,Footwear,770111641.035,H4,5.0,5.0,25.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2017,71,"Precious metals, gemstones and jewellery",3548041786.926,H4,3.1132075471698113,5.0,53.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2017,91,Clocks and watches,501995625.891,H4,5.0,5.0,49.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2018,33,"Perfumes, cosmetics and toiletries",1848425579.053,H4,5.299999993422936,5.0,29.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2018,42,Leather articles and travel goods,494037585.488,H4,5.420833349227905,5.0,20.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2018,61,Knitted apparel,1437023930.561,H4,5.066037735849057,5.0,106.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2018,62,Non-knitted apparel,1759327304.183,H4,5.035398230088496,5.0,113.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2018,64,Footwear,754355356.961,H4,6.730769230769231,5.0,26.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2018,71,"Precious metals, gemstones and jewellery",4193321611.098,H4,3.1132075471698113,5.0,53.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2018,91,Clocks and watches,532281506.535,H4,5.0,5.0,51.0,H3,682,Reporter code identified,False
+SAU,Saudi Arabia,2019,33,"Perfumes, cosmetics and toiletries",2176304264.259,H4,5.188761184955466,5.0,29.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2019,42,Leather articles and travel goods,603891945.969,H4,5.510900330543516,5.0,20.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2019,61,Knitted apparel,1678017935.383,H4,5.066037735849057,5.0,106.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2019,62,Non-knitted apparel,2302959237.093,H4,5.009500916515078,5.0,112.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2019,64,Footwear,934183562.245,H4,6.8,5.0,25.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2019,71,"Precious metals, gemstones and jewellery",3572342588.825,H4,3.1132075471698113,5.0,53.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2019,91,Clocks and watches,525285423.135,H4,5.0,5.0,49.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2020,33,"Perfumes, cosmetics and toiletries",1933557805.794,H4,5.1415708804952684,5.0,29.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2020,42,Leather articles and travel goods,435121799.255,H4,5.510900330543516,5.0,20.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2020,61,Knitted apparel,1522448065.139,H4,5.066037735849057,5.0,106.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2020,62,Non-knitted apparel,1810599765.135,H4,5.009500916515078,5.0,112.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2020,64,Footwear,649325315.5,H4,6.8,5.0,25.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2020,71,"Precious metals, gemstones and jewellery",1897480300.83,H4,3.1132075471698113,5.0,53.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2020,91,Clocks and watches,385623355.693,H4,5.0,5.0,49.0,H5,682,Reporter code identified,False
+SAU,Saudi Arabia,2021,33,"Perfumes, cosmetics and toiletries",1913398248.965,H5,,,,,,,
+SAU,Saudi Arabia,2021,42,Leather articles and travel goods,463141309.755,H5,,,,,,,
+SAU,Saudi Arabia,2021,61,Knitted apparel,1870742541.765,H5,,,,,,,
+SAU,Saudi Arabia,2021,62,Non-knitted apparel,2071423691.948,H5,,,,,,,
+SAU,Saudi Arabia,2021,64,Footwear,881455161.697,H5,,,,,,,
+SAU,Saudi Arabia,2021,71,"Precious metals, gemstones and jewellery",5296004195.6,H5,,,,,,,
+SAU,Saudi Arabia,2021,91,Clocks and watches,522388834.674,H5,,,,,,,
+SAU,Saudi Arabia,2022,33,"Perfumes, cosmetics and toiletries",2312592567.252,H6,5.10201149973376,5.0,29.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2022,42,Leather articles and travel goods,630160754.379,H6,5.420833349227905,5.0,20.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2022,61,Knitted apparel,1988478282.555,H6,5.09433962264151,5.0,106.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2022,62,Non-knitted apparel,2351158534.021,H6,5.028846153846154,5.0,104.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2022,64,Footwear,1007771081.472,H6,7.08,5.0,25.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2022,71,"Precious metals, gemstones and jewellery",7443689783.241,H6,3.1818181818181817,5.0,55.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2022,91,Clocks and watches,552915865.11,H6,5.0,5.0,48.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2023,33,"Perfumes, cosmetics and toiletries",2525853042.72,H6,5.152298845093826,5.0,29.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2023,42,Leather articles and travel goods,667031199.058,H6,5.420833349227905,5.0,20.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2023,61,Knitted apparel,1931498195.446,H6,5.09433962264151,5.0,106.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2023,62,Non-knitted apparel,2333042597.141,H6,5.028846153846154,5.0,104.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2023,64,Footwear,1054136517.38,H6,7.08,5.0,25.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2023,71,"Precious metals, gemstones and jewellery",8970050215.482,H6,3.1818181818181817,5.0,55.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2023,91,Clocks and watches,645026759.608,H6,5.0,5.0,48.0,H6,682,Reporter code identified,True
+SAU,Saudi Arabia,2024,33,"Perfumes, cosmetics and toiletries",2881664145.292,H6,,,,,,,
+SAU,Saudi Arabia,2024,42,Leather articles and travel goods,693346838.666,H6,,,,,,,
+SAU,Saudi Arabia,2024,61,Knitted apparel,1813557427.461,H6,,,,,,,
+SAU,Saudi Arabia,2024,62,Non-knitted apparel,2305870396.22,H6,,,,,,,
+SAU,Saudi Arabia,2024,64,Footwear,1109162186.404,H6,,,,,,,
+SAU,Saudi Arabia,2024,71,"Precious metals, gemstones and jewellery",10300394849.157,H6,,,,,,,
+SAU,Saudi Arabia,2024,91,Clocks and watches,566751838.631,H6,,,,,,,
+SGP,Singapore,2010,33,"Perfumes, cosmetics and toiletries",1909397522.548,H3,0.0,0.0,29.0,H3,702,Reporter code identified,True
+SGP,Singapore,2010,42,Leather articles and travel goods,802430643.59,H3,0.0,0.0,20.0,H3,702,Reporter code identified,True
+SGP,Singapore,2010,61,Knitted apparel,1017443356.142,H3,0.0,0.0,106.0,H3,702,Reporter code identified,True
+SGP,Singapore,2010,62,Non-knitted apparel,816467020.009,H3,0.0,0.0,113.0,H3,702,Reporter code identified,True
+SGP,Singapore,2010,64,Footwear,489737064.511,H3,0.0,0.0,26.0,H3,702,Reporter code identified,True
+SGP,Singapore,2010,71,"Precious metals, gemstones and jewellery",10328701909.661,H3,0.0,0.0,53.0,H3,702,Reporter code identified,True
+SGP,Singapore,2010,91,Clocks and watches,1527647965.761,H3,0.0,0.0,51.0,H3,702,Reporter code identified,True
+SGP,Singapore,2011,33,"Perfumes, cosmetics and toiletries",2355346217.115,H3,0.0,0.0,29.0,H3,702,Reporter code identified,True
+SGP,Singapore,2011,42,Leather articles and travel goods,1052436188.519,H3,0.0,0.0,20.0,H3,702,Reporter code identified,True
+SGP,Singapore,2011,61,Knitted apparel,1200319767.661,H3,0.0,0.0,106.0,H3,702,Reporter code identified,True
+SGP,Singapore,2011,62,Non-knitted apparel,997713469.04,H3,0.0,0.0,113.0,H3,702,Reporter code identified,True
+SGP,Singapore,2011,64,Footwear,576768548.98,H3,0.0,0.0,26.0,H3,702,Reporter code identified,True
+SGP,Singapore,2011,71,"Precious metals, gemstones and jewellery",14913366517.607,H3,0.0,0.0,53.0,H3,702,Reporter code identified,True
+SGP,Singapore,2011,91,Clocks and watches,2225106542.447,H3,0.0,0.0,51.0,H3,702,Reporter code identified,True
+SGP,Singapore,2012,33,"Perfumes, cosmetics and toiletries",2398218632.263,H4,0.0,0.0,29.0,H4,702,Reporter code identified,True
+SGP,Singapore,2012,42,Leather articles and travel goods,1077332619.092,H4,0.0,0.0,20.0,H4,702,Reporter code identified,True
+SGP,Singapore,2012,61,Knitted apparel,1228808095.436,H4,0.0,0.0,106.0,H4,702,Reporter code identified,True
+SGP,Singapore,2012,62,Non-knitted apparel,1010790945.437,H4,0.0,0.0,112.0,H4,702,Reporter code identified,True
+SGP,Singapore,2012,64,Footwear,611456415.408,H4,0.0,0.0,25.0,H4,702,Reporter code identified,True
+SGP,Singapore,2012,71,"Precious metals, gemstones and jewellery",14977396429.545,H4,0.0,0.0,53.0,H4,702,Reporter code identified,True
+SGP,Singapore,2012,91,Clocks and watches,1968453288.772,H4,0.0,0.0,49.0,H4,702,Reporter code identified,True
+SGP,Singapore,2013,33,"Perfumes, cosmetics and toiletries",2645035641.373,H4,0.0,0.0,29.0,H4,702,Reporter code identified,True
+SGP,Singapore,2013,42,Leather articles and travel goods,1216941176.839,H4,0.0,0.0,20.0,H4,702,Reporter code identified,True
+SGP,Singapore,2013,61,Knitted apparel,1679799561.559,H4,0.0,0.0,106.0,H4,702,Reporter code identified,True
+SGP,Singapore,2013,62,Non-knitted apparel,1090477241.743,H4,0.0,0.0,112.0,H4,702,Reporter code identified,True
+SGP,Singapore,2013,64,Footwear,686245040.529,H4,0.0,0.0,25.0,H4,702,Reporter code identified,True
+SGP,Singapore,2013,71,"Precious metals, gemstones and jewellery",23804668892.149,H4,0.0,0.0,53.0,H4,702,Reporter code identified,True
+SGP,Singapore,2013,91,Clocks and watches,1958380861.658,H4,0.0,0.0,49.0,H4,702,Reporter code identified,True
+SGP,Singapore,2014,33,"Perfumes, cosmetics and toiletries",2728286058.784,H4,0.0,0.0,29.0,H4,702,Reporter code identified,True
+SGP,Singapore,2014,42,Leather articles and travel goods,1351505501.088,H4,0.0,0.0,20.0,H4,702,Reporter code identified,True
+SGP,Singapore,2014,61,Knitted apparel,1264950745.991,H4,0.0,0.0,106.0,H4,702,Reporter code identified,True
+SGP,Singapore,2014,62,Non-knitted apparel,1137923864.006,H4,0.0,0.0,112.0,H4,702,Reporter code identified,True
+SGP,Singapore,2014,64,Footwear,733002917.378,H4,0.0,0.0,25.0,H4,702,Reporter code identified,True
+SGP,Singapore,2014,71,"Precious metals, gemstones and jewellery",21397039116.828,H4,0.0,0.0,53.0,H4,702,Reporter code identified,True
+SGP,Singapore,2014,91,Clocks and watches,2005810843.301,H4,0.0,0.0,49.0,H4,702,Reporter code identified,True
+SGP,Singapore,2015,33,"Perfumes, cosmetics and toiletries",2674202057.218,H4,0.0,0.0,29.0,H4,702,Reporter code identified,True
+SGP,Singapore,2015,42,Leather articles and travel goods,1413318553.024,H4,0.0,0.0,20.0,H4,702,Reporter code identified,True
+SGP,Singapore,2015,61,Knitted apparel,1286018256.217,H4,0.0,0.0,106.0,H4,702,Reporter code identified,True
+SGP,Singapore,2015,62,Non-knitted apparel,982373077.121,H4,0.0,0.0,112.0,H4,702,Reporter code identified,True
+SGP,Singapore,2015,64,Footwear,712111203.711,H4,0.0,0.0,25.0,H4,702,Reporter code identified,True
+SGP,Singapore,2015,71,"Precious metals, gemstones and jewellery",20757483021.786,H4,0.0,0.0,53.0,H4,702,Reporter code identified,True
+SGP,Singapore,2015,91,Clocks and watches,2077559911.564,H4,0.0,0.0,49.0,H4,702,Reporter code identified,True
+SGP,Singapore,2016,33,"Perfumes, cosmetics and toiletries",3047500042.562,H4,0.0,0.0,29.0,H4,702,Reporter code identified,True
+SGP,Singapore,2016,42,Leather articles and travel goods,1642743210.095,H4,0.0,0.0,20.0,H4,702,Reporter code identified,True
+SGP,Singapore,2016,61,Knitted apparel,1218253818.997,H4,0.0,0.0,106.0,H4,702,Reporter code identified,True
+SGP,Singapore,2016,62,Non-knitted apparel,1029883511.474,H4,0.0,0.0,112.0,H4,702,Reporter code identified,True
+SGP,Singapore,2016,64,Footwear,673124959.782,H4,0.0,0.0,25.0,H4,702,Reporter code identified,True
+SGP,Singapore,2016,71,"Precious metals, gemstones and jewellery",20478833656.811,H4,0.0,0.0,53.0,H4,702,Reporter code identified,True
+SGP,Singapore,2016,91,Clocks and watches,1760814912.662,H4,0.0,0.0,49.0,H4,702,Reporter code identified,True
+SGP,Singapore,2017,33,"Perfumes, cosmetics and toiletries",3651589952.46,H4,0.0,0.0,29.0,H4,702,Reporter code identified,True
+SGP,Singapore,2017,42,Leather articles and travel goods,1776265565.989,H4,0.0,0.0,20.0,H4,702,Reporter code identified,True
+SGP,Singapore,2017,61,Knitted apparel,1255629497.655,H4,0.0,0.0,106.0,H4,702,Reporter code identified,True
+SGP,Singapore,2017,62,Non-knitted apparel,1145333710.403,H4,0.0,0.0,112.0,H4,702,Reporter code identified,True
+SGP,Singapore,2017,64,Footwear,719839010.866,H4,0.0,0.0,25.0,H4,702,Reporter code identified,True
+SGP,Singapore,2017,71,"Precious metals, gemstones and jewellery",20114154019.064,H4,0.0,0.0,53.0,H4,702,Reporter code identified,True
+SGP,Singapore,2017,91,Clocks and watches,1804664085.85,H4,0.0,0.0,49.0,H4,702,Reporter code identified,True
+SGP,Singapore,2018,33,"Perfumes, cosmetics and toiletries",4477291060.392,H5,0.0,0.0,29.0,H4,702,Reporter code identified,False
+SGP,Singapore,2018,42,Leather articles and travel goods,1999215342.988,H5,0.0,0.0,20.0,H4,702,Reporter code identified,False
+SGP,Singapore,2018,61,Knitted apparel,1277245110.829,H5,0.0,0.0,106.0,H4,702,Reporter code identified,False
+SGP,Singapore,2018,62,Non-knitted apparel,1177022206.827,H5,0.0,0.0,112.0,H4,702,Reporter code identified,False
+SGP,Singapore,2018,64,Footwear,820553950.352,H5,0.0,0.0,25.0,H4,702,Reporter code identified,False
+SGP,Singapore,2018,71,"Precious metals, gemstones and jewellery",20395517604.203,H5,0.0,0.0,53.0,H4,702,Reporter code identified,False
+SGP,Singapore,2018,91,Clocks and watches,1943056985.793,H5,0.0,0.0,49.0,H4,702,Reporter code identified,False
+SGP,Singapore,2019,33,"Perfumes, cosmetics and toiletries",4793899645.75,H5,0.0,0.0,29.0,H5,702,Reporter code identified,True
+SGP,Singapore,2019,42,Leather articles and travel goods,2138327664.206,H5,0.0,0.0,20.0,H5,702,Reporter code identified,True
+SGP,Singapore,2019,61,Knitted apparel,1155477085.071,H5,0.0,0.0,106.0,H5,702,Reporter code identified,True
+SGP,Singapore,2019,62,Non-knitted apparel,1133878057.547,H5,0.0,0.0,112.0,H5,702,Reporter code identified,True
+SGP,Singapore,2019,64,Footwear,831249763.722,H5,0.0,0.0,25.0,H5,702,Reporter code identified,True
+SGP,Singapore,2019,71,"Precious metals, gemstones and jewellery",18864689547.861,H5,0.0,0.0,53.0,H5,702,Reporter code identified,True
+SGP,Singapore,2019,91,Clocks and watches,2130378598.432,H5,0.0,0.0,49.0,H5,702,Reporter code identified,True
+SGP,Singapore,2020,33,"Perfumes, cosmetics and toiletries",4240926919.969,H5,0.0,0.0,29.0,H5,702,Reporter code identified,True
+SGP,Singapore,2020,42,Leather articles and travel goods,1682356525.861,H5,0.0,0.0,20.0,H5,702,Reporter code identified,True
+SGP,Singapore,2020,61,Knitted apparel,884996698.559,H5,0.0,0.0,106.0,H5,702,Reporter code identified,True
+SGP,Singapore,2020,62,Non-knitted apparel,1155622131.419,H5,0.0,0.0,112.0,H5,702,Reporter code identified,True
+SGP,Singapore,2020,64,Footwear,593804936.786,H5,0.0,0.0,25.0,H5,702,Reporter code identified,True
+SGP,Singapore,2020,71,"Precious metals, gemstones and jewellery",22587085680.154,H5,0.0,0.0,53.0,H5,702,Reporter code identified,True
+SGP,Singapore,2020,91,Clocks and watches,1628753696.476,H5,0.0,0.0,49.0,H5,702,Reporter code identified,True
+SGP,Singapore,2021,33,"Perfumes, cosmetics and toiletries",4696556019.692,H5,0.0,0.0,29.0,H5,702,Reporter code identified,True
+SGP,Singapore,2021,42,Leather articles and travel goods,1796266879.618,H5,0.0,0.0,20.0,H5,702,Reporter code identified,True
+SGP,Singapore,2021,61,Knitted apparel,1046337102.693,H5,0.0,0.0,106.0,H5,702,Reporter code identified,True
+SGP,Singapore,2021,62,Non-knitted apparel,866018682.675,H5,0.0,0.0,112.0,H5,702,Reporter code identified,True
+SGP,Singapore,2021,64,Footwear,693620779.871,H5,0.0,0.0,25.0,H5,702,Reporter code identified,True
+SGP,Singapore,2021,71,"Precious metals, gemstones and jewellery",21500250806.292,H5,0.0,0.0,53.0,H5,702,Reporter code identified,True
+SGP,Singapore,2021,91,Clocks and watches,2161979798.192,H5,0.0,0.0,49.0,H5,702,Reporter code identified,True
+SGP,Singapore,2022,33,"Perfumes, cosmetics and toiletries",4787337570.992,H6,0.0,0.0,29.0,H5,702,Reporter code identified,False
+SGP,Singapore,2022,42,Leather articles and travel goods,2445182693.165,H6,0.0,0.0,20.0,H5,702,Reporter code identified,False
+SGP,Singapore,2022,61,Knitted apparel,1220362673.352,H6,0.0,0.0,106.0,H5,702,Reporter code identified,False
+SGP,Singapore,2022,62,Non-knitted apparel,1116686250.181,H6,0.0,0.0,112.0,H5,702,Reporter code identified,False
+SGP,Singapore,2022,64,Footwear,942318860.019,H6,0.0,0.0,25.0,H5,702,Reporter code identified,False
+SGP,Singapore,2022,71,"Precious metals, gemstones and jewellery",26532739596.937,H6,0.0,0.0,53.0,H5,702,Reporter code identified,False
+SGP,Singapore,2022,91,Clocks and watches,2603812864.545,H6,0.0,0.0,49.0,H5,702,Reporter code identified,False
+SGP,Singapore,2023,33,"Perfumes, cosmetics and toiletries",4883530579.765,H6,0.0,0.0,29.0,H5,702,Reporter code identified,False
+SGP,Singapore,2023,42,Leather articles and travel goods,2741323915.783,H6,0.0,0.0,20.0,H5,702,Reporter code identified,False
+SGP,Singapore,2023,61,Knitted apparel,1158210250.841,H6,0.0,0.0,106.0,H5,702,Reporter code identified,False
+SGP,Singapore,2023,62,Non-knitted apparel,1133399288.626,H6,0.0,0.0,112.0,H5,702,Reporter code identified,False
+SGP,Singapore,2023,64,Footwear,1012245526.353,H6,0.0,0.0,25.0,H5,702,Reporter code identified,False
+SGP,Singapore,2023,71,"Precious metals, gemstones and jewellery",20842644901.905,H6,0.0,0.0,53.0,H5,702,Reporter code identified,False
+SGP,Singapore,2023,91,Clocks and watches,2681878851.282,H6,0.0,0.0,49.0,H5,702,Reporter code identified,False
+SGP,Singapore,2024,33,"Perfumes, cosmetics and toiletries",4816653762.583,H6,,,,,,,
+SGP,Singapore,2024,42,Leather articles and travel goods,1821628872.297,H6,,,,,,,
+SGP,Singapore,2024,61,Knitted apparel,1109759318.583,H6,,,,,,,
+SGP,Singapore,2024,62,Non-knitted apparel,1120602234.736,H6,,,,,,,
+SGP,Singapore,2024,64,Footwear,918595950.976,H6,,,,,,,
+SGP,Singapore,2024,71,"Precious metals, gemstones and jewellery",24699629732.196,H6,,,,,,,
+SGP,Singapore,2024,91,Clocks and watches,2611352068.312,H6,,,,,,,
+THA,Thailand,2010,33,"Perfumes, cosmetics and toiletries",855214751.0,H3,16.551724137931036,20.0,29.0,H3,764,Reporter code identified,True
+THA,Thailand,2010,42,Leather articles and travel goods,218281203.0,H3,26.96428575515747,30.0,20.0,H3,764,Reporter code identified,True
+THA,Thailand,2010,61,Knitted apparel,174062125.0,H3,29.92452830188679,30.0,106.0,H3,764,Reporter code identified,True
+THA,Thailand,2010,62,Non-knitted apparel,246076631.0,H3,29.587035390128076,30.0,113.0,H3,764,Reporter code identified,True
+THA,Thailand,2010,64,Footwear,257912144.0,H3,25.96153846153846,30.0,26.0,H3,764,Reporter code identified,True
+THA,Thailand,2010,71,"Precious metals, gemstones and jewellery",10424986830.0,H3,4.8584905660377355,0.0,53.0,H3,764,Reporter code identified,True
+THA,Thailand,2010,91,Clocks and watches,466908910.0,H3,8.431372549019608,5.0,51.0,H3,764,Reporter code identified,True
+THA,Thailand,2011,33,"Perfumes, cosmetics and toiletries",971750215.0,H3,16.551724137931036,20.0,29.0,H3,764,Reporter code identified,True
+THA,Thailand,2011,42,Leather articles and travel goods,309424615.0,H3,27.21428575515747,30.0,20.0,H3,764,Reporter code identified,True
+THA,Thailand,2011,61,Knitted apparel,227333346.0,H3,29.92452830188679,30.0,106.0,H3,764,Reporter code identified,True
+THA,Thailand,2011,62,Non-knitted apparel,305671079.0,H3,30.715353974198873,30.0,113.0,H3,764,Reporter code identified,True
+THA,Thailand,2011,64,Footwear,286049716.0,H3,26.25,30.0,26.0,H3,764,Reporter code identified,True
+THA,Thailand,2011,71,"Precious metals, gemstones and jewellery",20641732502.0,H3,4.8584905660377355,0.0,53.0,H3,764,Reporter code identified,True
+THA,Thailand,2011,91,Clocks and watches,642231665.0,H3,8.431372549019608,5.0,51.0,H3,764,Reporter code identified,True
+THA,Thailand,2012,33,"Perfumes, cosmetics and toiletries",1151308680.0,H4,,,,,,,
+THA,Thailand,2012,42,Leather articles and travel goods,410949123.0,H4,,,,,,,
+THA,Thailand,2012,61,Knitted apparel,271655870.0,H4,,,,,,,
+THA,Thailand,2012,62,Non-knitted apparel,366062949.0,H4,,,,,,,
+THA,Thailand,2012,64,Footwear,217168462.0,H4,,,,,,,
+THA,Thailand,2012,71,"Precious metals, gemstones and jewellery",13782755466.0,H4,,,,,,,
+THA,Thailand,2012,91,Clocks and watches,624895405.0,H4,,,,,,,
+THA,Thailand,2013,33,"Perfumes, cosmetics and toiletries",1294524835.0,H4,16.551724137931036,20.0,29.0,H4,764,Reporter code identified,True
+THA,Thailand,2013,42,Leather articles and travel goods,494419571.0,H4,27.5,30.0,20.0,H4,764,Reporter code identified,True
+THA,Thailand,2013,61,Knitted apparel,287359265.0,H4,29.92924528301887,30.0,106.0,H4,764,Reporter code identified,True
+THA,Thailand,2013,62,Non-knitted apparel,405128930.0,H4,29.27380953516279,30.0,112.0,H4,764,Reporter code identified,True
+THA,Thailand,2013,64,Footwear,263952041.0,H4,26.73333335876465,30.0,25.0,H4,764,Reporter code identified,True
+THA,Thailand,2013,71,"Precious metals, gemstones and jewellery",18328869698.0,H4,4.943396226415095,0.0,53.0,H4,764,Reporter code identified,True
+THA,Thailand,2013,91,Clocks and watches,733101017.0,H4,8.46938775510204,5.0,49.0,H4,764,Reporter code identified,True
+THA,Thailand,2014,33,"Perfumes, cosmetics and toiletries",1286575670.0,H4,16.551724203701678,20.0,29.0,H4,764,Reporter code identified,True
+THA,Thailand,2014,42,Leather articles and travel goods,509727508.0,H4,27.500000190734863,30.0,20.0,H4,764,Reporter code identified,True
+THA,Thailand,2014,61,Knitted apparel,316373511.0,H4,29.92924531900658,30.0,106.0,H4,764,Reporter code identified,True
+THA,Thailand,2014,62,Non-knitted apparel,448812847.0,H4,29.27380953516279,30.0,112.0,H4,764,Reporter code identified,True
+THA,Thailand,2014,64,Footwear,316110576.0,H4,26.733333435058594,30.0,25.0,H4,764,Reporter code identified,True
+THA,Thailand,2014,71,"Precious metals, gemstones and jewellery",9475094587.0,H4,4.943396226415095,0.0,53.0,H4,764,Reporter code identified,True
+THA,Thailand,2014,91,Clocks and watches,749381460.0,H4,8.46938775510204,5.0,49.0,H4,764,Reporter code identified,True
+THA,Thailand,2015,33,"Perfumes, cosmetics and toiletries",1434005847.78,H4,16.551724203701678,20.0,29.0,H4,764,Reporter code identified,True
+THA,Thailand,2015,42,Leather articles and travel goods,511136425.86,H4,27.250000190734863,30.0,20.0,H4,764,Reporter code identified,True
+THA,Thailand,2015,61,Knitted apparel,360396810.41,H4,29.92924531900658,30.0,106.0,H4,764,Reporter code identified,True
+THA,Thailand,2015,62,Non-knitted apparel,479791390.91,H4,29.27380953516279,30.0,112.0,H4,764,Reporter code identified,True
+THA,Thailand,2015,64,Footwear,349876791.76,H4,26.733333435058594,30.0,25.0,H4,764,Reporter code identified,True
+THA,Thailand,2015,71,"Precious metals, gemstones and jewellery",9901631626.28,H4,4.90566037735849,0.0,53.0,H4,764,Reporter code identified,True
+THA,Thailand,2015,91,Clocks and watches,879085865.62,H4,8.46938775510204,5.0,49.0,H4,764,Reporter code identified,True
+THA,Thailand,2016,33,"Perfumes, cosmetics and toiletries",1564657587.58,H4,16.413793103448278,20.0,29.0,H4,764,Reporter code identified,True
+THA,Thailand,2016,42,Leather articles and travel goods,563832911.59,H4,19.5,20.0,20.0,H4,764,Reporter code identified,True
+THA,Thailand,2016,61,Knitted apparel,401865602.51,H4,29.92924528301887,30.0,106.0,H4,764,Reporter code identified,True
+THA,Thailand,2016,62,Non-knitted apparel,563822067.02,H4,29.27380953516279,30.0,112.0,H4,764,Reporter code identified,True
+THA,Thailand,2016,64,Footwear,386512775.7,H4,26.73333335876465,30.0,25.0,H4,764,Reporter code identified,True
+THA,Thailand,2016,71,"Precious metals, gemstones and jewellery",8603509127.83,H4,2.5157232644423,0.0,53.0,H4,764,Reporter code identified,True
+THA,Thailand,2016,91,Clocks and watches,745925321.51,H4,6.612244897959184,5.0,49.0,H4,764,Reporter code identified,True
+THA,Thailand,2017,33,"Perfumes, cosmetics and toiletries",1669515117.11,H5,16.413793103448278,20.0,29.0,H5,764,Reporter code identified,True
+THA,Thailand,2017,42,Leather articles and travel goods,588045203.16,H5,19.5,20.0,20.0,H5,764,Reporter code identified,True
+THA,Thailand,2017,61,Knitted apparel,445867660.25,H5,29.92924528301887,30.0,106.0,H5,764,Reporter code identified,True
+THA,Thailand,2017,62,Non-knitted apparel,578938828.85,H5,29.294217705726624,30.0,112.0,H5,764,Reporter code identified,True
+THA,Thailand,2017,64,Footwear,393089635.77,H5,26.73333335876465,30.0,25.0,H5,764,Reporter code identified,True
+THA,Thailand,2017,71,"Precious metals, gemstones and jewellery",15076030898.52,H5,0.0,0.0,53.0,H5,764,Reporter code identified,True
+THA,Thailand,2017,91,Clocks and watches,652558332.12,H5,6.612244897959184,5.0,49.0,H5,764,Reporter code identified,True
+THA,Thailand,2018,33,"Perfumes, cosmetics and toiletries",1952318857.65,H5,16.413793103448278,20.0,29.0,H5,764,Reporter code identified,True
+THA,Thailand,2018,42,Leather articles and travel goods,714955210.88,H5,18.92857141494751,20.0,20.0,H5,764,Reporter code identified,True
+THA,Thailand,2018,61,Knitted apparel,577807516.81,H5,29.92924528301887,30.0,106.0,H5,764,Reporter code identified,True
+THA,Thailand,2018,62,Non-knitted apparel,728238069.5,H5,29.132372822080338,30.0,112.0,H5,764,Reporter code identified,True
+THA,Thailand,2018,64,Footwear,540954468.03,H5,26.73333335876465,30.0,25.0,H5,764,Reporter code identified,True
+THA,Thailand,2018,71,"Precious metals, gemstones and jewellery",15788805702.07,H5,0.0,0.0,53.0,H5,764,Reporter code identified,True
+THA,Thailand,2018,91,Clocks and watches,773049592.76,H5,6.612244897959184,5.0,49.0,H5,764,Reporter code identified,True
+THA,Thailand,2019,33,"Perfumes, cosmetics and toiletries",2084368157.786,H5,16.413793103448278,20.0,29.0,H5,764,Reporter code identified,True
+THA,Thailand,2019,42,Leather articles and travel goods,790792483.671,H5,19.5,20.0,20.0,H5,764,Reporter code identified,True
+THA,Thailand,2019,61,Knitted apparel,600105495.729,H5,29.92924528301887,30.0,106.0,H5,764,Reporter code identified,True
+THA,Thailand,2019,62,Non-knitted apparel,764768139.806,H5,29.294217705726624,30.0,112.0,H5,764,Reporter code identified,True
+THA,Thailand,2019,64,Footwear,658762344.034,H5,26.73333335876465,30.0,25.0,H5,764,Reporter code identified,True
+THA,Thailand,2019,71,"Precious metals, gemstones and jewellery",12092675885.546,H5,2.5157232644423,0.0,53.0,H5,764,Reporter code identified,True
+THA,Thailand,2019,91,Clocks and watches,757048868.191,H5,6.612244897959184,5.0,49.0,H5,764,Reporter code identified,True
+THA,Thailand,2020,33,"Perfumes, cosmetics and toiletries",1543453377.294,H5,16.413793103448278,20.0,29.0,H5,764,Reporter code identified,True
+THA,Thailand,2020,42,Leather articles and travel goods,610384393.563,H5,19.5,20.0,20.0,H5,764,Reporter code identified,True
+THA,Thailand,2020,61,Knitted apparel,479916970.853,H5,29.92924528301887,30.0,106.0,H5,764,Reporter code identified,True
+THA,Thailand,2020,62,Non-knitted apparel,632687205.256,H5,29.294217705726624,30.0,112.0,H5,764,Reporter code identified,True
+THA,Thailand,2020,64,Footwear,524520265.884,H5,26.73333335876465,30.0,25.0,H5,764,Reporter code identified,True
+THA,Thailand,2020,71,"Precious metals, gemstones and jewellery",8067496357.275,H5,0.0,0.0,53.0,H5,764,Reporter code identified,True
+THA,Thailand,2020,91,Clocks and watches,579704258.465,H5,6.612244897959184,5.0,49.0,H5,764,Reporter code identified,True
+THA,Thailand,2021,33,"Perfumes, cosmetics and toiletries",1504766356.591,H5,16.413793103448278,20.0,29.0,H5,764,Reporter code identified,True
+THA,Thailand,2021,42,Leather articles and travel goods,678581025.391,H5,19.5,20.0,20.0,H5,764,Reporter code identified,True
+THA,Thailand,2021,61,Knitted apparel,444934396.365,H5,29.92924528301887,30.0,106.0,H5,764,Reporter code identified,True
+THA,Thailand,2021,62,Non-knitted apparel,623622033.508,H5,29.294217705726624,30.0,112.0,H5,764,Reporter code identified,True
+THA,Thailand,2021,64,Footwear,505520924.796,H5,26.73333335876465,30.0,25.0,H5,764,Reporter code identified,True
+THA,Thailand,2021,71,"Precious metals, gemstones and jewellery",12591888367.433,H5,0.0,0.0,53.0,H5,764,Reporter code identified,True
+THA,Thailand,2021,91,Clocks and watches,712874527.059,H5,6.612244897959184,5.0,49.0,H5,764,Reporter code identified,True
+THA,Thailand,2022,33,"Perfumes, cosmetics and toiletries",1670903167.773,H6,16.413793103448278,20.0,29.0,H6,764,Reporter code identified,True
+THA,Thailand,2022,42,Leather articles and travel goods,957617250.324,H6,19.5,20.0,20.0,H6,764,Reporter code identified,True
+THA,Thailand,2022,61,Knitted apparel,587175655.274,H6,29.92924528301887,30.0,106.0,H6,764,Reporter code identified,True
+THA,Thailand,2022,62,Non-knitted apparel,710869962.904,H6,29.065018305411705,30.0,104.0,H6,764,Reporter code identified,True
+THA,Thailand,2022,64,Footwear,627364177.071,H6,26.73333335876465,30.0,25.0,H6,764,Reporter code identified,True
+THA,Thailand,2022,71,"Precious metals, gemstones and jewellery",16718761850.113,H6,0.18181818181818182,0.0,55.0,H6,764,Reporter code identified,True
+THA,Thailand,2022,91,Clocks and watches,855212411.349,H6,6.645833333333333,5.0,48.0,H6,764,Reporter code identified,True
+THA,Thailand,2023,33,"Perfumes, cosmetics and toiletries",1838979858.626,H6,16.413793103448278,20.0,29.0,H6,764,Reporter code identified,True
+THA,Thailand,2023,42,Leather articles and travel goods,1105255190.814,H6,19.5,20.0,20.0,H6,764,Reporter code identified,True
+THA,Thailand,2023,61,Knitted apparel,716331999.096,H6,29.92924528301887,30.0,106.0,H6,764,Reporter code identified,True
+THA,Thailand,2023,62,Non-knitted apparel,767799064.295,H6,29.065018305411705,30.0,104.0,H6,764,Reporter code identified,True
+THA,Thailand,2023,64,Footwear,755387630.969,H6,26.73333335876465,30.0,25.0,H6,764,Reporter code identified,True
+THA,Thailand,2023,71,"Precious metals, gemstones and jewellery",13555892622.58,H6,0.18181818181818182,0.0,55.0,H6,764,Reporter code identified,True
+THA,Thailand,2023,91,Clocks and watches,1029863351.38,H6,6.645833333333333,5.0,48.0,H6,764,Reporter code identified,True
+THA,Thailand,2024,33,"Perfumes, cosmetics and toiletries",2036085498.826,H6,,,,,,,
+THA,Thailand,2024,42,Leather articles and travel goods,1099841370.388,H6,,,,,,,
+THA,Thailand,2024,61,Knitted apparel,692847764.795,H6,,,,,,,
+THA,Thailand,2024,62,Non-knitted apparel,918063481.214,H6,,,,,,,
+THA,Thailand,2024,64,Footwear,797423664.335,H6,,,,,,,
+THA,Thailand,2024,71,"Precious metals, gemstones and jewellery",21290942210.351,H6,,,,,,,
+THA,Thailand,2024,91,Clocks and watches,897835616.154,H6,,,,,,,
+USA,United States,2010,33,"Perfumes, cosmetics and toiletries",8242517917.0,H3,1.5126436825456293,0.0,29.0,H3,840,Reporter code identified,True
+USA,United States,2010,42,Leather articles and travel goods,10524277741.0,H3,7.331738120317463,7.549999952316285,20.0,H3,840,Reporter code identified,True
+USA,United States,2010,61,Knitted apparel,39949252910.0,H3,11.58784811226827,11.699999809265151,106.0,H3,840,Reporter code identified,True
+USA,United States,2010,62,Non-knitted apparel,35696559638.0,H3,9.362075889005068,8.55624961853027,113.0,H3,840,Reporter code identified,True
+USA,United States,2010,64,Footwear,21928568071.0,H3,11.108547018124508,6.583333253860475,26.0,H3,840,Reporter code identified,True
+USA,United States,2010,71,"Precious metals, gemstones and jewellery",52859464440.0,H3,2.10676098994489,0.0,53.0,H3,840,Reporter code identified,True
+USA,United States,2010,91,Clocks and watches,3837531626.0,H3,2.0052287625331506,0.0,51.0,H3,840,Reporter code identified,True
+USA,United States,2011,33,"Perfumes, cosmetics and toiletries",9140577114.0,H3,1.5126436825456293,0.0,29.0,H3,840,Reporter code identified,True
+USA,United States,2011,42,Leather articles and travel goods,11721894420.0,H3,7.331738120317463,7.549999952316285,20.0,H3,840,Reporter code identified,True
+USA,United States,2011,61,Knitted apparel,43285857103.0,H3,11.587848085277487,11.699999809265151,106.0,H3,840,Reporter code identified,True
+USA,United States,2011,62,Non-knitted apparel,38246890554.0,H3,9.36207598184062,8.55624961853027,113.0,H3,840,Reporter code identified,True
+USA,United States,2011,64,Footwear,23651479188.0,H3,11.108547018124508,6.583333253860475,26.0,H3,840,Reporter code identified,True
+USA,United States,2011,71,"Precious metals, gemstones and jewellery",67032352933.0,H3,2.1067610079387453,0.0,53.0,H3,840,Reporter code identified,True
+USA,United States,2011,91,Clocks and watches,4928486878.0,H3,2.0052287625331506,0.0,51.0,H3,840,Reporter code identified,True
+USA,United States,2012,33,"Perfumes, cosmetics and toiletries",9755252714.0,H4,1.5126436825456293,0.0,29.0,H4,840,Reporter code identified,True
+USA,United States,2012,42,Leather articles and travel goods,12730972490.0,H4,7.331738120317463,7.549999952316285,20.0,H4,840,Reporter code identified,True
+USA,United States,2012,61,Knitted apparel,42598145913.0,H4,11.58784811226827,11.699999809265151,106.0,H4,840,Reporter code identified,True
+USA,United States,2012,62,Non-knitted apparel,38089454810.0,H4,9.361588472766533,8.528124809265135,112.0,H4,840,Reporter code identified,True
+USA,United States,2012,64,Footwear,24863319591.0,H4,10.492400007247923,6.75,25.0,H4,840,Reporter code identified,True
+USA,United States,2012,71,"Precious metals, gemstones and jewellery",62822892743.0,H4,2.10676098994489,0.0,53.0,H4,840,Reporter code identified,True
+USA,United States,2012,91,Clocks and watches,4932922913.0,H4,2.0527210916791643,0.0,49.0,H4,840,Reporter code identified,True
+USA,United States,2013,33,"Perfumes, cosmetics and toiletries",10774900850.0,H4,1.5126436825456293,0.0,29.0,H4,840,Reporter code identified,True
+USA,United States,2013,42,Leather articles and travel goods,13412699865.0,H4,7.331738120317463,7.549999952316285,20.0,H4,840,Reporter code identified,True
+USA,United States,2013,61,Knitted apparel,44423860186.0,H4,11.587848085277487,11.699999809265151,106.0,H4,840,Reporter code identified,True
+USA,United States,2013,62,Non-knitted apparel,39319973171.0,H4,9.361588566430976,8.528124809265135,112.0,H4,840,Reporter code identified,True
+USA,United States,2013,64,Footwear,25776428165.0,H4,10.492400007247923,6.75,25.0,H4,840,Reporter code identified,True
+USA,United States,2013,71,"Precious metals, gemstones and jewellery",64465513482.0,H4,2.1067610079387453,0.0,53.0,H4,840,Reporter code identified,True
+USA,United States,2013,91,Clocks and watches,5230109837.0,H4,2.0527210916791643,0.0,49.0,H4,840,Reporter code identified,True
+USA,United States,2014,33,"Perfumes, cosmetics and toiletries",11546996441.0,H4,1.5126436825456293,0.0,29.0,H4,840,Reporter code identified,True
+USA,United States,2014,42,Leather articles and travel goods,13871141319.0,H4,7.331738120317463,7.549999952316285,20.0,H4,840,Reporter code identified,True
+USA,United States,2014,61,Knitted apparel,46627467575.0,H4,11.587848085277487,11.699999809265151,106.0,H4,840,Reporter code identified,True
+USA,United States,2014,62,Non-knitted apparel,39099512733.0,H4,9.361588566430976,8.528124809265135,112.0,H4,840,Reporter code identified,True
+USA,United States,2014,64,Footwear,27044538948.0,H4,10.492400007247923,6.75,25.0,H4,840,Reporter code identified,True
+USA,United States,2014,71,"Precious metals, gemstones and jewellery",64072251359.0,H4,2.1067610079387453,0.0,53.0,H4,840,Reporter code identified,True
+USA,United States,2014,91,Clocks and watches,5515521452.0,H4,2.0527210916791643,0.0,49.0,H4,840,Reporter code identified,True
+USA,United States,2015,33,"Perfumes, cosmetics and toiletries",12083749572.0,H4,1.5126436825456293,0.0,29.0,H4,840,Reporter code identified,True
+USA,United States,2015,42,Leather articles and travel goods,14448716285.0,H4,7.331738120317463,7.549999952316285,20.0,H4,840,Reporter code identified,True
+USA,United States,2015,61,Knitted apparel,48514527157.0,H4,11.58784811226827,11.699999809265151,106.0,H4,840,Reporter code identified,True
+USA,United States,2015,62,Non-knitted apparel,40574495214.0,H4,9.361588472766533,8.528124809265135,112.0,H4,840,Reporter code identified,True
+USA,United States,2015,64,Footwear,28725315926.0,H4,10.471150007247923,6.75,25.0,H4,840,Reporter code identified,True
+USA,United States,2015,71,"Precious metals, gemstones and jewellery",58320313532.0,H4,2.10676098994489,0.0,53.0,H4,840,Reporter code identified,True
+USA,United States,2015,91,Clocks and watches,5813055373.0,H4,2.0527210916791643,0.0,49.0,H4,840,Reporter code identified,True
+USA,United States,2016,33,"Perfumes, cosmetics and toiletries",12543662568.0,H4,1.5126436825456293,0.0,29.0,H4,840,Reporter code identified,True
+USA,United States,2016,42,Leather articles and travel goods,13177536307.0,H4,7.331738120317463,7.549999952316285,20.0,H4,840,Reporter code identified,True
+USA,United States,2016,61,Knitted apparel,45417624169.0,H4,11.58784811226827,11.699999809265151,106.0,H4,840,Reporter code identified,True
+USA,United States,2016,62,Non-knitted apparel,38551530945.0,H4,9.361588472766533,8.528124809265135,112.0,H4,840,Reporter code identified,True
+USA,United States,2016,64,Footwear,26550453452.0,H4,10.471150007247923,6.75,25.0,H4,840,Reporter code identified,True
+USA,United States,2016,71,"Precious metals, gemstones and jewellery",65334744236.0,H4,2.10676098994489,0.0,53.0,H4,840,Reporter code identified,True
+USA,United States,2016,91,Clocks and watches,5134308042.0,H4,2.0527210916791643,0.0,49.0,H4,840,Reporter code identified,True
+USA,United States,2017,33,"Perfumes, cosmetics and toiletries",13539721794.0,H5,1.2988505753977546,0.0,29.0,H5,840,Reporter code identified,True
+USA,United States,2017,42,Leather articles and travel goods,13475025053.0,H5,7.37613099217415,7.40000009536743,20.0,H5,840,Reporter code identified,True
+USA,United States,2017,61,Knitted apparel,45748924363.0,H5,11.188123318384278,11.33303594589235,106.0,H5,840,Reporter code identified,True
+USA,United States,2017,62,Non-knitted apparel,37807716274.0,H5,9.004458159208298,8.0,112.0,H5,840,Reporter code identified,True
+USA,United States,2017,64,Footwear,26607286687.0,H5,10.233317432403563,6.5,25.0,H5,840,Reporter code identified,True
+USA,United States,2017,71,"Precious metals, gemstones and jewellery",58779047269.0,H5,2.0172956012329966,0.0,53.0,H5,840,Reporter code identified,True
+USA,United States,2017,91,Clocks and watches,4898229489.0,H5,1.9438775510204083,0.0,49.0,H5,840,Reporter code identified,True
+USA,United States,2018,33,"Perfumes, cosmetics and toiletries",15074333090.0,H5,1.5126436825456293,0.0,29.0,H5,840,Reporter code identified,True
+USA,United States,2018,42,Leather articles and travel goods,14374673549.0,H5,7.731880980730057,7.549999952316285,20.0,H5,840,Reporter code identified,True
+USA,United States,2018,61,Knitted apparel,47698335626.0,H5,11.58784811226827,11.699999809265151,106.0,H5,840,Reporter code identified,True
+USA,United States,2018,62,Non-knitted apparel,39029999093.0,H5,9.36082528637988,8.528124809265135,112.0,H5,840,Reporter code identified,True
+USA,United States,2018,64,Footwear,27543109819.0,H5,10.471150007247923,6.75,25.0,H5,840,Reporter code identified,True
+USA,United States,2018,71,"Precious metals, gemstones and jewellery",59833690496.0,H5,2.10676098994489,0.0,53.0,H5,840,Reporter code identified,True
+USA,United States,2018,91,Clocks and watches,4814299384.0,H5,2.0527210916791643,0.0,49.0,H5,840,Reporter code identified,True
+USA,United States,2019,33,"Perfumes, cosmetics and toiletries",14584487319.0,H5,1.5126436825456293,0.0,29.0,H5,840,Reporter code identified,True
+USA,United States,2019,42,Leather articles and travel goods,13288144840.0,H5,7.731880980730057,7.549999952316285,20.0,H5,840,Reporter code identified,True
+USA,United States,2019,61,Knitted apparel,48241179417.0,H5,11.58784811226827,11.699999809265151,106.0,H5,840,Reporter code identified,True
+USA,United States,2019,62,Non-knitted apparel,39281623129.0,H5,9.36082528637988,8.528124809265135,112.0,H5,840,Reporter code identified,True
+USA,United States,2019,64,Footwear,28192905999.0,H5,10.471150007247923,6.75,25.0,H5,840,Reporter code identified,True
+USA,United States,2019,71,"Precious metals, gemstones and jewellery",57168219460.0,H5,2.10676098994489,0.0,53.0,H5,840,Reporter code identified,True
+USA,United States,2019,91,Clocks and watches,5208398177.0,H5,2.0527210916791643,0.0,49.0,H5,840,Reporter code identified,True
+USA,United States,2020,33,"Perfumes, cosmetics and toiletries",13568993720.0,H5,1.5126436825456293,0.0,29.0,H5,840,Reporter code identified,True
+USA,United States,2020,42,Leather articles and travel goods,10183951543.0,H5,7.731880980730057,7.549999952316285,20.0,H5,840,Reporter code identified,True
+USA,United States,2020,61,Knitted apparel,38263896504.0,H5,11.58784811226827,11.699999809265151,106.0,H5,840,Reporter code identified,True
+USA,United States,2020,62,Non-knitted apparel,32923447949.0,H5,9.36082528637988,8.528124809265135,112.0,H5,840,Reporter code identified,True
+USA,United States,2020,64,Footwear,21509715490.0,H5,10.471150007247923,6.75,25.0,H5,840,Reporter code identified,True
+USA,United States,2020,71,"Precious metals, gemstones and jewellery",104819659766.0,H5,2.10676098994489,0.0,53.0,H5,840,Reporter code identified,True
+USA,United States,2020,91,Clocks and watches,4283946285.0,H5,2.0527210916791643,0.0,49.0,H5,840,Reporter code identified,True
+USA,United States,2021,33,"Perfumes, cosmetics and toiletries",16546315314.0,H5,1.5126436825456293,0.0,29.0,H5,840,Reporter code identified,True
+USA,United States,2021,42,Leather articles and travel goods,13950552972.0,H5,7.731880980730057,7.549999952316285,20.0,H5,840,Reporter code identified,True
+USA,United States,2021,61,Knitted apparel,52283427843.0,H5,11.58784811226827,11.699999809265151,106.0,H5,840,Reporter code identified,True
+USA,United States,2021,62,Non-knitted apparel,35064055539.0,H5,9.36082528637988,8.528124809265135,112.0,H5,840,Reporter code identified,True
+USA,United States,2021,64,Footwear,28644840621.0,H5,10.471150007247923,6.75,25.0,H5,840,Reporter code identified,True
+USA,United States,2021,71,"Precious metals, gemstones and jewellery",91899738975.0,H5,2.10676098994489,0.0,53.0,H5,840,Reporter code identified,True
+USA,United States,2021,91,Clocks and watches,6380604806.0,H5,2.0527210916791643,0.0,49.0,H5,840,Reporter code identified,True
+USA,United States,2022,33,"Perfumes, cosmetics and toiletries",19450808249.0,H6,1.544876916655179,0.0,29.0,H6,840,Reporter code identified,True
+USA,United States,2022,42,Leather articles and travel goods,17447423132.0,H6,7.686287337541581,7.549999952316285,20.0,H6,840,Reporter code identified,True
+USA,United States,2022,61,Knitted apparel,60784840541.0,H6,13.055358787752551,13.1999998092651,106.0,H6,840,Reporter code identified,True
+USA,United States,2022,62,Non-knitted apparel,44567970718.0,H6,10.956886291503906,10.550000190734849,104.0,H6,840,Reporter code identified,True
+USA,United States,2022,64,Footwear,37966585947.0,H6,11.60415646553039,7.5,25.0,H6,840,Reporter code identified,True
+USA,United States,2022,71,"Precious metals, gemstones and jewellery",93914106366.0,H6,2.142878772995689,0.0,55.0,H6,840,Reporter code identified,True
+USA,United States,2022,91,Clocks and watches,6846917524.0,H6,5.1191442393852995,4.9082190990448,48.0,H6,840,Reporter code identified,True
+USA,United States,2023,33,"Perfumes, cosmetics and toiletries",20086343897.0,H6,1.5126436825456293,0.0,29.0,H6,840,Reporter code identified,True
+USA,United States,2023,42,Leather articles and travel goods,13924378530.0,H6,7.731880980730057,7.549999952316285,20.0,H6,840,Reporter code identified,True
+USA,United States,2023,61,Knitted apparel,45244511786.0,H6,11.58784811226827,11.699999809265151,106.0,H6,840,Reporter code identified,True
+USA,United States,2023,62,Non-knitted apparel,36346897291.0,H6,9.623412842933947,8.733333110809326,104.0,H6,840,Reporter code identified,True
+USA,United States,2023,64,Footwear,26791726775.0,H6,10.471150007247923,6.75,25.0,H6,840,Reporter code identified,True
+USA,United States,2023,71,"Precious metals, gemstones and jewellery",85487330425.0,H6,2.142878772995689,0.0,55.0,H6,840,Reporter code identified,True
+USA,United States,2023,91,Clocks and watches,7099709240.0,H6,1.9805555542310078,0.0,48.0,H6,840,Reporter code identified,True
+USA,United States,2024,33,"Perfumes, cosmetics and toiletries",23214635965.0,H6,,,,,,,
+USA,United States,2024,42,Leather articles and travel goods,14292130651.0,H6,,,,,,,
+USA,United States,2024,61,Knitted apparel,47374918519.0,H6,,,,,,,
+USA,United States,2024,62,Non-knitted apparel,36334604985.0,H6,,,,,,,
+USA,United States,2024,64,Footwear,28387904756.0,H6,,,,,,,
+USA,United States,2024,71,"Precious metals, gemstones and jewellery",87201168464.0,H6,,,,,,,
+USA,United States,2024,91,Clocks and watches,7741184959.0,H6,,,,,,,

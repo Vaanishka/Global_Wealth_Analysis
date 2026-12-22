@@ -1,8 +1,0 @@
-indicator,expected_records,available_values,missing_values
-gdp_per_capita_ppp,210,210,0
-gdp_growth,210,195,15
-gini_index,210,132,78
-fdi_net_inflows_pct_gdp,210,210,0
-net_migration,210,210,0
-tourism_receipts_usd,210,134,76
-air_passengers_carried,210,196,14

@@ -1,0 +1,34 @@
+city_id,city,iso3,year,report_year,prime_residential_price_growth_pct,source,source_url,retrieval_date,observation_period_verified
+bangkok,Bangkok,THA,,2025,1.4,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+bengaluru,Bengaluru,IND,,2025,4.1,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+delhi,Delhi,IND,,2025,6.7,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+dubai,Dubai,ARE,,2025,16.9,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+jakarta,Jakarta,IDN,,2025,0.5,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+jeddah,Jeddah,SAU,,2025,9.6,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+london,London,GBR,,2025,-1.0,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+mexico_city,Mexico City,MEX,,2025,8.9,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+milan,Milan,ITA,,2025,3.5,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+mumbai,Mumbai,IND,,2025,6.1,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+new_york,New York,USA,,2025,-0.3,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+paris,Paris,FRA,,2025,0.8,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+riyadh,Riyadh,SAU,,2025,16.0,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+seoul,Seoul,KOR,,2025,18.4,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+singapore,Singapore,SGP,,2025,3.6,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+tokyo,Tokyo,JPN,,2025,12.1,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+zurich,Zurich,CHE,,2025,4.4,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+bangkok,Bangkok,THA,,2026,6.3,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+bengaluru,Bengaluru,IND,,2026,9.4,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+delhi,Delhi,IND,,2026,6.9,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+dubai,Dubai,ARE,,2026,25.1,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+jakarta,Jakarta,IDN,,2026,0.8,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+jeddah,Jeddah,SAU,,2026,7.2,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+london,London,GBR,,2026,-4.7,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+mexico_city,Mexico City,MEX,,2026,9.4,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+milan,Milan,ITA,,2026,0.4,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+mumbai,Mumbai,IND,,2026,8.7,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+new_york,New York,USA,,2026,0.8,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+paris,Paris,FRA,,2026,1.3,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+riyadh,Riyadh,SAU,,2026,3.5,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+seoul,Seoul,KOR,,2026,14.7,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+singapore,Singapore,SGP,,2026,7.9,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
+tokyo,Tokyo,JPN,,2026,58.5,Knight Frank - PIRI,https://www.knightfrank.com/wealthreport,2026-12-22,False
